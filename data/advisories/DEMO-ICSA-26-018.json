@@ -1,0 +1,25 @@
+{
+  "id": "DEMO-ICSA-26-018",
+  "title": "Authentication bypass in controller firmware",
+  "description": "Fictional advisory used to exercise the matcher.",
+  "published": "2026-09-28",
+  "configurations": [
+    {
+      "operator": "OR",
+      "negate": false,
+      "cpeMatch": [
+        {
+          "criteria": "cpe:2.3:o:dunmoor:rs-4830_firmware:*:*:*:*:*:*:*:*",
+          "vulnerable": true,
+          "versionStartIncluding": "4.7",
+          "versionEndExcluding": "5.3"
+        },
+        {
+          "criteria": "cpe:2.3:o:sundermere:st-6187_firmware:*:*:*:*:*:*:*:*",
+          "vulnerable": true,
+          "versionEndExcluding": "1.4.0"
+        }
+      ]
+    }
+  ]
+}

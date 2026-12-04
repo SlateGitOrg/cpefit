@@ -1,0 +1,2690 @@
+[
+  {
+    "cpe": "cpe:2.3:h:brindlecross:acw-5580:-:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ACW-5580"
+  },
+  {
+    "cpe": "cpe:2.3:h:brindlecross:acw-558:-:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ACW-558"
+  },
+  {
+    "cpe": "cpe:2.3:h:brindlecross:ft-2999:-:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial FT-2999"
+  },
+  {
+    "cpe": "cpe:2.3:h:brindlecross:rtr-8464s:-:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial RTR-8464S"
+  },
+  {
+    "cpe": "cpe:2.3:h:brindlecross:zf-7863:-:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ZF-7863"
+  },
+  {
+    "cpe": "cpe:2.3:h:corvane:bb-6699:-:*:*:*:*:*:*:*",
+    "title": "Corvane Systems BB-6699"
+  },
+  {
+    "cpe": "cpe:2.3:h:corvane:mrl-4196a:-:*:*:*:*:*:*:*",
+    "title": "Corvane Systems MRL-4196A"
+  },
+  {
+    "cpe": "cpe:2.3:h:corvane:tpz-4123:-:*:*:*:*:*:*:*",
+    "title": "Corvane Systems TPZ-4123"
+  },
+  {
+    "cpe": "cpe:2.3:h:corvane:ztr-5100:-:*:*:*:*:*:*:*",
+    "title": "Corvane Systems ZTR-5100"
+  },
+  {
+    "cpe": "cpe:2.3:h:corvane:ztr-510:-:*:*:*:*:*:*:*",
+    "title": "Corvane Systems ZTR-510"
+  },
+  {
+    "cpe": "cpe:2.3:h:dunmoor:bnp-3962a:-:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies BNP-3962A"
+  },
+  {
+    "cpe": "cpe:2.3:h:dunmoor:cc-6580:-:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies CC-6580"
+  },
+  {
+    "cpe": "cpe:2.3:h:dunmoor:cc-658:-:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies CC-658"
+  },
+  {
+    "cpe": "cpe:2.3:h:dunmoor:hg-6018:-:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies HG-6018"
+  },
+  {
+    "cpe": "cpe:2.3:h:dunmoor:rs-4830:-:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies RS-4830"
+  },
+  {
+    "cpe": "cpe:2.3:h:kestrelway:az-5246:-:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems AZ-5246"
+  },
+  {
+    "cpe": "cpe:2.3:h:kestrelway:ehr-5722:-:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems EHR-5722"
+  },
+  {
+    "cpe": "cpe:2.3:h:kestrelway:laf-9250:-:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems LAF-9250"
+  },
+  {
+    "cpe": "cpe:2.3:h:kestrelway:laf-925:-:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems LAF-925"
+  },
+  {
+    "cpe": "cpe:2.3:h:kestrelway:nyh-3149:-:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems NYH-3149"
+  },
+  {
+    "cpe": "cpe:2.3:h:marrowgate:aek-7920:-:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls AEK-7920"
+  },
+  {
+    "cpe": "cpe:2.3:h:marrowgate:aek-792:-:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls AEK-792"
+  },
+  {
+    "cpe": "cpe:2.3:h:marrowgate:fyy-8425:-:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls FYY-8425"
+  },
+  {
+    "cpe": "cpe:2.3:h:marrowgate:lut-477:-:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls LUT-477"
+  },
+  {
+    "cpe": "cpe:2.3:h:marrowgate:wh-3467:-:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls WH-3467"
+  },
+  {
+    "cpe": "cpe:2.3:h:ostenvale:fun-1320:-:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications FUN-1320"
+  },
+  {
+    "cpe": "cpe:2.3:h:ostenvale:fun-132:-:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications FUN-132"
+  },
+  {
+    "cpe": "cpe:2.3:h:ostenvale:sg-1396a:-:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications SG-1396A"
+  },
+  {
+    "cpe": "cpe:2.3:h:ostenvale:ut-6502:-:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications UT-6502"
+  },
+  {
+    "cpe": "cpe:2.3:h:ostenvale:zb-5521:-:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications ZB-5521"
+  },
+  {
+    "cpe": "cpe:2.3:h:pellimar:am-7861:-:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments AM-7861"
+  },
+  {
+    "cpe": "cpe:2.3:h:pellimar:jn-2513a:-:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments JN-2513A"
+  },
+  {
+    "cpe": "cpe:2.3:h:pellimar:rz-6160:-:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments RZ-6160"
+  },
+  {
+    "cpe": "cpe:2.3:h:pellimar:xmd-1020:-:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments XMD-1020"
+  },
+  {
+    "cpe": "cpe:2.3:h:pellimar:xmd-102:-:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments XMD-102"
+  },
+  {
+    "cpe": "cpe:2.3:h:quillmark:cbn-3752s:-:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation CBN-3752S"
+  },
+  {
+    "cpe": "cpe:2.3:h:quillmark:nln-3360:-:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation NLN-3360"
+  },
+  {
+    "cpe": "cpe:2.3:h:quillmark:qx-2000:-:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation QX-2000"
+  },
+  {
+    "cpe": "cpe:2.3:h:quillmark:qx-200:-:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation QX-200"
+  },
+  {
+    "cpe": "cpe:2.3:h:quillmark:uf-8331:-:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation UF-8331"
+  },
+  {
+    "cpe": "cpe:2.3:h:sundermere:gm-511:-:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation GM-511"
+  },
+  {
+    "cpe": "cpe:2.3:h:sundermere:ly-1650:-:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation LY-1650"
+  },
+  {
+    "cpe": "cpe:2.3:h:sundermere:ly-165:-:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation LY-165"
+  },
+  {
+    "cpe": "cpe:2.3:h:sundermere:st-6187:-:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation ST-6187"
+  },
+  {
+    "cpe": "cpe:2.3:h:sundermere:tt-6228:-:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation TT-6228"
+  },
+  {
+    "cpe": "cpe:2.3:h:tarnhollow:kam-2828:-:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric KAM-2828"
+  },
+  {
+    "cpe": "cpe:2.3:h:tarnhollow:mxn-7781:-:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric MXN-7781"
+  },
+  {
+    "cpe": "cpe:2.3:h:tarnhollow:plj-3664:-:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric PLJ-3664"
+  },
+  {
+    "cpe": "cpe:2.3:h:tarnhollow:ra-9470:-:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric RA-9470"
+  },
+  {
+    "cpe": "cpe:2.3:h:tarnhollow:ra-947:-:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric RA-947"
+  },
+  {
+    "cpe": "cpe:2.3:h:veridane:bnc-5513:-:*:*:*:*:*:*:*",
+    "title": "Veridane Controls BNC-5513"
+  },
+  {
+    "cpe": "cpe:2.3:h:veridane:je-280:-:*:*:*:*:*:*:*",
+    "title": "Veridane Controls JE-280"
+  },
+  {
+    "cpe": "cpe:2.3:h:veridane:ug-4690:-:*:*:*:*:*:*:*",
+    "title": "Veridane Controls UG-4690"
+  },
+  {
+    "cpe": "cpe:2.3:h:veridane:ug-469:-:*:*:*:*:*:*:*",
+    "title": "Veridane Controls UG-469"
+  },
+  {
+    "cpe": "cpe:2.3:h:veridane:wp-6961a:-:*:*:*:*:*:*:*",
+    "title": "Veridane Controls WP-6961A"
+  },
+  {
+    "cpe": "cpe:2.3:h:wexmoor:jkn-1388e:-:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments JKN-1388E"
+  },
+  {
+    "cpe": "cpe:2.3:h:wexmoor:nz-1892s:-:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments NZ-1892S"
+  },
+  {
+    "cpe": "cpe:2.3:h:wexmoor:wn-5076:-:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments WN-5076"
+  },
+  {
+    "cpe": "cpe:2.3:h:wexmoor:yl-8490:-:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments YL-8490"
+  },
+  {
+    "cpe": "cpe:2.3:h:wexmoor:yl-849:-:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments YL-849"
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:acw-5580_firmware:28.028:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ACW-5580 firmware 28.028",
+    "runs_on": [
+      "acw-558",
+      "acw-5580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:acw-5580_firmware:28.031:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ACW-5580 firmware 28.031",
+    "runs_on": [
+      "acw-558",
+      "acw-5580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:acw-5580_firmware:29.002:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ACW-5580 firmware 29.002",
+    "runs_on": [
+      "acw-558",
+      "acw-5580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:acw-5580_firmware:30.006:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ACW-5580 firmware 30.006",
+    "runs_on": [
+      "acw-558",
+      "acw-5580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:acw-5580_firmware:30.010:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ACW-5580 firmware 30.010",
+    "runs_on": [
+      "acw-558",
+      "acw-5580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:acw-5580_firmware:31.003:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ACW-5580 firmware 31.003",
+    "runs_on": [
+      "acw-558",
+      "acw-5580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:acw-5580_firmware:31.021:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ACW-5580 firmware 31.021",
+    "runs_on": [
+      "acw-558",
+      "acw-5580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:acw-5580_firmware:31.039:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ACW-5580 firmware 31.039",
+    "runs_on": [
+      "acw-558",
+      "acw-5580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:ft-2999_firmware:23.015:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial FT-2999 firmware 23.015",
+    "runs_on": [
+      "ft-2999"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:ft-2999_firmware:23.033:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial FT-2999 firmware 23.033",
+    "runs_on": [
+      "ft-2999"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:ft-2999_firmware:24.001:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial FT-2999 firmware 24.001",
+    "runs_on": [
+      "ft-2999"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:ft-2999_firmware:24.021:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial FT-2999 firmware 24.021",
+    "runs_on": [
+      "ft-2999"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:ft-2999_firmware:24.022:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial FT-2999 firmware 24.022",
+    "runs_on": [
+      "ft-2999"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:ft-2999_firmware:24.024:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial FT-2999 firmware 24.024",
+    "runs_on": [
+      "ft-2999"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:ft-2999_firmware:24.028:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial FT-2999 firmware 24.028",
+    "runs_on": [
+      "ft-2999"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:ft-2999_firmware:25.001:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial FT-2999 firmware 25.001",
+    "runs_on": [
+      "ft-2999"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:rtr-8464s_firmware:18.035:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial RTR-8464S firmware 18.035",
+    "runs_on": [
+      "rtr-8464s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:rtr-8464s_firmware:19.004:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial RTR-8464S firmware 19.004",
+    "runs_on": [
+      "rtr-8464s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:rtr-8464s_firmware:19.012:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial RTR-8464S firmware 19.012",
+    "runs_on": [
+      "rtr-8464s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:rtr-8464s_firmware:20.005:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial RTR-8464S firmware 20.005",
+    "runs_on": [
+      "rtr-8464s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:rtr-8464s_firmware:21.004:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial RTR-8464S firmware 21.004",
+    "runs_on": [
+      "rtr-8464s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:rtr-8464s_firmware:21.023:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial RTR-8464S firmware 21.023",
+    "runs_on": [
+      "rtr-8464s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:rtr-8464s_firmware:21.043:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial RTR-8464S firmware 21.043",
+    "runs_on": [
+      "rtr-8464s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:rtr-8464s_firmware:21.051:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial RTR-8464S firmware 21.051",
+    "runs_on": [
+      "rtr-8464s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:zf-7863_firmware:17.005:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ZF-7863 firmware 17.005",
+    "runs_on": [
+      "zf-7863"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:zf-7863_firmware:17.010:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ZF-7863 firmware 17.010",
+    "runs_on": [
+      "zf-7863"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:zf-7863_firmware:17.014:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ZF-7863 firmware 17.014",
+    "runs_on": [
+      "zf-7863"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:zf-7863_firmware:18.002:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ZF-7863 firmware 18.002",
+    "runs_on": [
+      "zf-7863"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:zf-7863_firmware:19.008:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ZF-7863 firmware 19.008",
+    "runs_on": [
+      "zf-7863"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:zf-7863_firmware:19.019:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ZF-7863 firmware 19.019",
+    "runs_on": [
+      "zf-7863"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:zf-7863_firmware:19.035:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ZF-7863 firmware 19.035",
+    "runs_on": [
+      "zf-7863"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:brindlecross:zf-7863_firmware:19.046:*:*:*:*:*:*:*",
+    "title": "Brindlecross Industrial ZF-7863 firmware 19.046",
+    "runs_on": [
+      "zf-7863"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:bb-6699_firmware:16.034:*:*:*:*:*:*:*",
+    "title": "Corvane Systems BB-6699 firmware 16.034",
+    "runs_on": [
+      "bb-6699"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:bb-6699_firmware:17.002:*:*:*:*:*:*:*",
+    "title": "Corvane Systems BB-6699 firmware 17.002",
+    "runs_on": [
+      "bb-6699"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:bb-6699_firmware:17.012:*:*:*:*:*:*:*",
+    "title": "Corvane Systems BB-6699 firmware 17.012",
+    "runs_on": [
+      "bb-6699"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:bb-6699_firmware:18.005:*:*:*:*:*:*:*",
+    "title": "Corvane Systems BB-6699 firmware 18.005",
+    "runs_on": [
+      "bb-6699"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:bb-6699_firmware:19.003:*:*:*:*:*:*:*",
+    "title": "Corvane Systems BB-6699 firmware 19.003",
+    "runs_on": [
+      "bb-6699"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:bb-6699_firmware:20.004:*:*:*:*:*:*:*",
+    "title": "Corvane Systems BB-6699 firmware 20.004",
+    "runs_on": [
+      "bb-6699"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:bb-6699_firmware:20.021:*:*:*:*:*:*:*",
+    "title": "Corvane Systems BB-6699 firmware 20.021",
+    "runs_on": [
+      "bb-6699"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:bb-6699_firmware:20.041:*:*:*:*:*:*:*",
+    "title": "Corvane Systems BB-6699 firmware 20.041",
+    "runs_on": [
+      "bb-6699"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:tpz-4123_firmware:22.037:*:*:*:*:*:*:*",
+    "title": "Corvane Systems TPZ-4123 firmware 22.037",
+    "runs_on": [
+      "tpz-4123"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:tpz-4123_firmware:23.008:*:*:*:*:*:*:*",
+    "title": "Corvane Systems TPZ-4123 firmware 23.008",
+    "runs_on": [
+      "tpz-4123"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:tpz-4123_firmware:23.016:*:*:*:*:*:*:*",
+    "title": "Corvane Systems TPZ-4123 firmware 23.016",
+    "runs_on": [
+      "tpz-4123"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:tpz-4123_firmware:24.006:*:*:*:*:*:*:*",
+    "title": "Corvane Systems TPZ-4123 firmware 24.006",
+    "runs_on": [
+      "tpz-4123"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:tpz-4123_firmware:24.019:*:*:*:*:*:*:*",
+    "title": "Corvane Systems TPZ-4123 firmware 24.019",
+    "runs_on": [
+      "tpz-4123"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:tpz-4123_firmware:25.006:*:*:*:*:*:*:*",
+    "title": "Corvane Systems TPZ-4123 firmware 25.006",
+    "runs_on": [
+      "tpz-4123"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:tpz-4123_firmware:25.022:*:*:*:*:*:*:*",
+    "title": "Corvane Systems TPZ-4123 firmware 25.022",
+    "runs_on": [
+      "tpz-4123"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:tpz-4123_firmware:26.001:*:*:*:*:*:*:*",
+    "title": "Corvane Systems TPZ-4123 firmware 26.001",
+    "runs_on": [
+      "tpz-4123"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:ztr-5100_firmware:29.029:*:*:*:*:*:*:*",
+    "title": "Corvane Systems ZTR-5100 firmware 29.029",
+    "runs_on": [
+      "ztr-510",
+      "ztr-5100"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:ztr-5100_firmware:29.032:*:*:*:*:*:*:*",
+    "title": "Corvane Systems ZTR-5100 firmware 29.032",
+    "runs_on": [
+      "ztr-510",
+      "ztr-5100"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:ztr-5100_firmware:29.040:*:*:*:*:*:*:*",
+    "title": "Corvane Systems ZTR-5100 firmware 29.040",
+    "runs_on": [
+      "ztr-510",
+      "ztr-5100"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:ztr-5100_firmware:29.058:*:*:*:*:*:*:*",
+    "title": "Corvane Systems ZTR-5100 firmware 29.058",
+    "runs_on": [
+      "ztr-510",
+      "ztr-5100"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:ztr-5100_firmware:30.001:*:*:*:*:*:*:*",
+    "title": "Corvane Systems ZTR-5100 firmware 30.001",
+    "runs_on": [
+      "ztr-510",
+      "ztr-5100"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:ztr-5100_firmware:31.004:*:*:*:*:*:*:*",
+    "title": "Corvane Systems ZTR-5100 firmware 31.004",
+    "runs_on": [
+      "ztr-510",
+      "ztr-5100"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:ztr-5100_firmware:31.009:*:*:*:*:*:*:*",
+    "title": "Corvane Systems ZTR-5100 firmware 31.009",
+    "runs_on": [
+      "ztr-510",
+      "ztr-5100"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:corvane:ztr-5100_firmware:31.015:*:*:*:*:*:*:*",
+    "title": "Corvane Systems ZTR-5100 firmware 31.015",
+    "runs_on": [
+      "ztr-510",
+      "ztr-5100"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:bnp-3962a_firmware:5.10:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies BNP-3962A firmware 5.10",
+    "runs_on": [
+      "bnp-3962a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:bnp-3962a_firmware:5.13:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies BNP-3962A firmware 5.13",
+    "runs_on": [
+      "bnp-3962a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:bnp-3962a_firmware:5.5:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies BNP-3962A firmware 5.5",
+    "runs_on": [
+      "bnp-3962a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:bnp-3962a_firmware:5.6:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies BNP-3962A firmware 5.6",
+    "runs_on": [
+      "bnp-3962a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:bnp-3962a_firmware:5.8:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies BNP-3962A firmware 5.8",
+    "runs_on": [
+      "bnp-3962a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:bnp-3962a_firmware:5.9:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies BNP-3962A firmware 5.9",
+    "runs_on": [
+      "bnp-3962a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:bnp-3962a_firmware:6.0:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies BNP-3962A firmware 6.0",
+    "runs_on": [
+      "bnp-3962a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:bnp-3962a_firmware:6.2:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies BNP-3962A firmware 6.2",
+    "runs_on": [
+      "bnp-3962a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:cc-6580_firmware:2.11:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies CC-6580 firmware 2.11",
+    "runs_on": [
+      "cc-658",
+      "cc-6580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:cc-6580_firmware:2.13:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies CC-6580 firmware 2.13",
+    "runs_on": [
+      "cc-658",
+      "cc-6580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:cc-6580_firmware:2.15:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies CC-6580 firmware 2.15",
+    "runs_on": [
+      "cc-658",
+      "cc-6580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:cc-6580_firmware:2.4:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies CC-6580 firmware 2.4",
+    "runs_on": [
+      "cc-658",
+      "cc-6580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:cc-6580_firmware:2.5:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies CC-6580 firmware 2.5",
+    "runs_on": [
+      "cc-658",
+      "cc-6580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:cc-6580_firmware:2.6:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies CC-6580 firmware 2.6",
+    "runs_on": [
+      "cc-658",
+      "cc-6580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:cc-6580_firmware:2.9:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies CC-6580 firmware 2.9",
+    "runs_on": [
+      "cc-658",
+      "cc-6580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:cc-6580_firmware:3.0:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies CC-6580 firmware 3.0",
+    "runs_on": [
+      "cc-658",
+      "cc-6580"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:hg-6018_firmware:3.4:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies HG-6018 firmware 3.4",
+    "runs_on": [
+      "hg-6018"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:hg-6018_firmware:3.6:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies HG-6018 firmware 3.6",
+    "runs_on": [
+      "hg-6018"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:hg-6018_firmware:3.8:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies HG-6018 firmware 3.8",
+    "runs_on": [
+      "hg-6018"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:hg-6018_firmware:4.0:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies HG-6018 firmware 4.0",
+    "runs_on": [
+      "hg-6018"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:hg-6018_firmware:4.1:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies HG-6018 firmware 4.1",
+    "runs_on": [
+      "hg-6018"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:hg-6018_firmware:4.2:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies HG-6018 firmware 4.2",
+    "runs_on": [
+      "hg-6018"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:hg-6018_firmware:4.5:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies HG-6018 firmware 4.5",
+    "runs_on": [
+      "hg-6018"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:hg-6018_firmware:4.6:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies HG-6018 firmware 4.6",
+    "runs_on": [
+      "hg-6018"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:rs-4830_firmware:4.10:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies RS-4830 firmware 4.10",
+    "runs_on": [
+      "rs-4830"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:rs-4830_firmware:4.4:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies RS-4830 firmware 4.4",
+    "runs_on": [
+      "rs-4830"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:rs-4830_firmware:4.6:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies RS-4830 firmware 4.6",
+    "runs_on": [
+      "rs-4830"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:rs-4830_firmware:4.7:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies RS-4830 firmware 4.7",
+    "runs_on": [
+      "rs-4830"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:rs-4830_firmware:5.0:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies RS-4830 firmware 5.0",
+    "runs_on": [
+      "rs-4830"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:rs-4830_firmware:5.3:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies RS-4830 firmware 5.3",
+    "runs_on": [
+      "rs-4830"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:rs-4830_firmware:5.6:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies RS-4830 firmware 5.6",
+    "runs_on": [
+      "rs-4830"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:dunmoor:rs-4830_firmware:5.8:*:*:*:*:*:*:*",
+    "title": "Dunmoor Technologies RS-4830 firmware 5.8",
+    "runs_on": [
+      "rs-4830"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:az-5246_firmware:6.10:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems AZ-5246 firmware 6.10",
+    "runs_on": [
+      "az-5246"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:az-5246_firmware:6.11:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems AZ-5246 firmware 6.11",
+    "runs_on": [
+      "az-5246"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:az-5246_firmware:6.2:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems AZ-5246 firmware 6.2",
+    "runs_on": [
+      "az-5246"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:az-5246_firmware:6.3:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems AZ-5246 firmware 6.3",
+    "runs_on": [
+      "az-5246"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:az-5246_firmware:6.4:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems AZ-5246 firmware 6.4",
+    "runs_on": [
+      "az-5246"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:az-5246_firmware:6.5:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems AZ-5246 firmware 6.5",
+    "runs_on": [
+      "az-5246"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:az-5246_firmware:6.8:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems AZ-5246 firmware 6.8",
+    "runs_on": [
+      "az-5246"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:az-5246_firmware:6.9:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems AZ-5246 firmware 6.9",
+    "runs_on": [
+      "az-5246"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:ehr-5722_firmware:10.0:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems EHR-5722 firmware 10.0",
+    "runs_on": [
+      "ehr-5722"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:ehr-5722_firmware:6.2:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems EHR-5722 firmware 6.2",
+    "runs_on": [
+      "ehr-5722"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:ehr-5722_firmware:7.0:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems EHR-5722 firmware 7.0",
+    "runs_on": [
+      "ehr-5722"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:ehr-5722_firmware:7.1:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems EHR-5722 firmware 7.1",
+    "runs_on": [
+      "ehr-5722"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:ehr-5722_firmware:7.4:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems EHR-5722 firmware 7.4",
+    "runs_on": [
+      "ehr-5722"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:ehr-5722_firmware:8.0:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems EHR-5722 firmware 8.0",
+    "runs_on": [
+      "ehr-5722"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:ehr-5722_firmware:8.2:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems EHR-5722 firmware 8.2",
+    "runs_on": [
+      "ehr-5722"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:ehr-5722_firmware:9.0:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems EHR-5722 firmware 9.0",
+    "runs_on": [
+      "ehr-5722"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:laf-9250_firmware:3.11:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems LAF-9250 firmware 3.11",
+    "runs_on": [
+      "laf-925",
+      "laf-9250"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:laf-9250_firmware:3.13:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems LAF-9250 firmware 3.13",
+    "runs_on": [
+      "laf-925",
+      "laf-9250"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:laf-9250_firmware:3.14:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems LAF-9250 firmware 3.14",
+    "runs_on": [
+      "laf-925",
+      "laf-9250"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:laf-9250_firmware:3.17:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems LAF-9250 firmware 3.17",
+    "runs_on": [
+      "laf-925",
+      "laf-9250"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:laf-9250_firmware:3.19:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems LAF-9250 firmware 3.19",
+    "runs_on": [
+      "laf-925",
+      "laf-9250"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:laf-9250_firmware:3.5:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems LAF-9250 firmware 3.5",
+    "runs_on": [
+      "laf-925",
+      "laf-9250"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:laf-9250_firmware:3.6:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems LAF-9250 firmware 3.6",
+    "runs_on": [
+      "laf-925",
+      "laf-9250"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:kestrelway:laf-9250_firmware:3.9:*:*:*:*:*:*:*",
+    "title": "Kestrelway Systems LAF-9250 firmware 3.9",
+    "runs_on": [
+      "laf-925",
+      "laf-9250"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:aek-7920_firmware:4.11:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls AEK-7920 firmware 4.11",
+    "runs_on": [
+      "aek-792",
+      "aek-7920"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:aek-7920_firmware:4.13:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls AEK-7920 firmware 4.13",
+    "runs_on": [
+      "aek-792",
+      "aek-7920"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:aek-7920_firmware:4.14:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls AEK-7920 firmware 4.14",
+    "runs_on": [
+      "aek-792",
+      "aek-7920"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:aek-7920_firmware:4.1:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls AEK-7920 firmware 4.1",
+    "runs_on": [
+      "aek-792",
+      "aek-7920"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:aek-7920_firmware:4.2:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls AEK-7920 firmware 4.2",
+    "runs_on": [
+      "aek-792",
+      "aek-7920"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:aek-7920_firmware:4.4:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls AEK-7920 firmware 4.4",
+    "runs_on": [
+      "aek-792",
+      "aek-7920"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:aek-7920_firmware:4.6:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls AEK-7920 firmware 4.6",
+    "runs_on": [
+      "aek-792",
+      "aek-7920"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:aek-7920_firmware:4.8:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls AEK-7920 firmware 4.8",
+    "runs_on": [
+      "aek-792",
+      "aek-7920"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:fyy-8425_firmware:3.4:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls FYY-8425 firmware 3.4",
+    "runs_on": [
+      "fyy-8425"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:fyy-8425_firmware:3.5:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls FYY-8425 firmware 3.5",
+    "runs_on": [
+      "fyy-8425"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:fyy-8425_firmware:4.0:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls FYY-8425 firmware 4.0",
+    "runs_on": [
+      "fyy-8425"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:fyy-8425_firmware:5.0:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls FYY-8425 firmware 5.0",
+    "runs_on": [
+      "fyy-8425"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:fyy-8425_firmware:6.0:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls FYY-8425 firmware 6.0",
+    "runs_on": [
+      "fyy-8425"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:fyy-8425_firmware:6.3:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls FYY-8425 firmware 6.3",
+    "runs_on": [
+      "fyy-8425"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:fyy-8425_firmware:6.6:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls FYY-8425 firmware 6.6",
+    "runs_on": [
+      "fyy-8425"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:fyy-8425_firmware:7.0:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls FYY-8425 firmware 7.0",
+    "runs_on": [
+      "fyy-8425"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:lut-477_firmware:3.1:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls LUT-477 firmware 3.1",
+    "runs_on": [
+      "lut-477"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:lut-477_firmware:3.4:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls LUT-477 firmware 3.4",
+    "runs_on": [
+      "lut-477"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:lut-477_firmware:4.0:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls LUT-477 firmware 4.0",
+    "runs_on": [
+      "lut-477"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:lut-477_firmware:5.0:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls LUT-477 firmware 5.0",
+    "runs_on": [
+      "lut-477"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:lut-477_firmware:5.2:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls LUT-477 firmware 5.2",
+    "runs_on": [
+      "lut-477"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:lut-477_firmware:5.4:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls LUT-477 firmware 5.4",
+    "runs_on": [
+      "lut-477"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:lut-477_firmware:6.0:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls LUT-477 firmware 6.0",
+    "runs_on": [
+      "lut-477"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:marrowgate:lut-477_firmware:6.1:*:*:*:*:*:*:*",
+    "title": "Marrowgate Controls LUT-477 firmware 6.1",
+    "runs_on": [
+      "lut-477"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:fun-1320_firmware:1.3.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications FUN-1320 firmware 1.3.0",
+    "runs_on": [
+      "fun-132",
+      "fun-1320"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:fun-1320_firmware:1.4.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications FUN-1320 firmware 1.4.0",
+    "runs_on": [
+      "fun-132",
+      "fun-1320"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:fun-1320_firmware:1.4.2:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications FUN-1320 firmware 1.4.2",
+    "runs_on": [
+      "fun-132",
+      "fun-1320"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:fun-1320_firmware:1.4.3:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications FUN-1320 firmware 1.4.3",
+    "runs_on": [
+      "fun-132",
+      "fun-1320"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:fun-1320_firmware:2.0.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications FUN-1320 firmware 2.0.0",
+    "runs_on": [
+      "fun-132",
+      "fun-1320"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:fun-1320_firmware:2.1.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications FUN-1320 firmware 2.1.0",
+    "runs_on": [
+      "fun-132",
+      "fun-1320"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:fun-1320_firmware:2.1.1:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications FUN-1320 firmware 2.1.1",
+    "runs_on": [
+      "fun-132",
+      "fun-1320"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:fun-1320_firmware:2.1.3:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications FUN-1320 firmware 2.1.3",
+    "runs_on": [
+      "fun-132",
+      "fun-1320"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:ut-6502_firmware:2.0.2:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications UT-6502 firmware 2.0.2",
+    "runs_on": [
+      "ut-6502"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:ut-6502_firmware:2.0.4:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications UT-6502 firmware 2.0.4",
+    "runs_on": [
+      "ut-6502"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:ut-6502_firmware:3.0.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications UT-6502 firmware 3.0.0",
+    "runs_on": [
+      "ut-6502"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:ut-6502_firmware:3.0.1:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications UT-6502 firmware 3.0.1",
+    "runs_on": [
+      "ut-6502"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:ut-6502_firmware:4.0.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications UT-6502 firmware 4.0.0",
+    "runs_on": [
+      "ut-6502"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:ut-6502_firmware:4.0.2:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications UT-6502 firmware 4.0.2",
+    "runs_on": [
+      "ut-6502"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:ut-6502_firmware:4.1.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications UT-6502 firmware 4.1.0",
+    "runs_on": [
+      "ut-6502"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:ut-6502_firmware:4.2.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications UT-6502 firmware 4.2.0",
+    "runs_on": [
+      "ut-6502"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:zb-5521_firmware:1.0.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications ZB-5521 firmware 1.0.0",
+    "runs_on": [
+      "zb-5521"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:zb-5521_firmware:1.0.1:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications ZB-5521 firmware 1.0.1",
+    "runs_on": [
+      "zb-5521"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:zb-5521_firmware:1.0.3:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications ZB-5521 firmware 1.0.3",
+    "runs_on": [
+      "zb-5521"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:zb-5521_firmware:2.0.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications ZB-5521 firmware 2.0.0",
+    "runs_on": [
+      "zb-5521"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:zb-5521_firmware:2.1.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications ZB-5521 firmware 2.1.0",
+    "runs_on": [
+      "zb-5521"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:zb-5521_firmware:2.2.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications ZB-5521 firmware 2.2.0",
+    "runs_on": [
+      "zb-5521"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:zb-5521_firmware:2.2.1:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications ZB-5521 firmware 2.2.1",
+    "runs_on": [
+      "zb-5521"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:ostenvale:zb-5521_firmware:2.3.0:*:*:*:*:*:*:*",
+    "title": "Ostenvale Communications ZB-5521 firmware 2.3.0",
+    "runs_on": [
+      "zb-5521"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:am-7861_firmware:20.015:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments AM-7861 firmware 20.015",
+    "runs_on": [
+      "am-7861"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:am-7861_firmware:20.023:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments AM-7861 firmware 20.023",
+    "runs_on": [
+      "am-7861"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:am-7861_firmware:21.007:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments AM-7861 firmware 21.007",
+    "runs_on": [
+      "am-7861"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:am-7861_firmware:21.019:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments AM-7861 firmware 21.019",
+    "runs_on": [
+      "am-7861"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:am-7861_firmware:21.039:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments AM-7861 firmware 21.039",
+    "runs_on": [
+      "am-7861"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:am-7861_firmware:22.002:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments AM-7861 firmware 22.002",
+    "runs_on": [
+      "am-7861"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:am-7861_firmware:22.019:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments AM-7861 firmware 22.019",
+    "runs_on": [
+      "am-7861"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:am-7861_firmware:23.004:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments AM-7861 firmware 23.004",
+    "runs_on": [
+      "am-7861"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:jn-2513a_firmware:17.028:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments JN-2513A firmware 17.028",
+    "runs_on": [
+      "jn-2513a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:jn-2513a_firmware:17.033:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments JN-2513A firmware 17.033",
+    "runs_on": [
+      "jn-2513a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:jn-2513a_firmware:17.036:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments JN-2513A firmware 17.036",
+    "runs_on": [
+      "jn-2513a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:jn-2513a_firmware:17.047:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments JN-2513A firmware 17.047",
+    "runs_on": [
+      "jn-2513a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:jn-2513a_firmware:18.008:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments JN-2513A firmware 18.008",
+    "runs_on": [
+      "jn-2513a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:jn-2513a_firmware:18.023:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments JN-2513A firmware 18.023",
+    "runs_on": [
+      "jn-2513a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:jn-2513a_firmware:18.026:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments JN-2513A firmware 18.026",
+    "runs_on": [
+      "jn-2513a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:jn-2513a_firmware:18.042:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments JN-2513A firmware 18.042",
+    "runs_on": [
+      "jn-2513a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:xmd-1020_firmware:10.034:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments XMD-1020 firmware 10.034",
+    "runs_on": [
+      "xmd-102",
+      "xmd-1020"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:xmd-1020_firmware:10.044:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments XMD-1020 firmware 10.044",
+    "runs_on": [
+      "xmd-102",
+      "xmd-1020"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:xmd-1020_firmware:10.057:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments XMD-1020 firmware 10.057",
+    "runs_on": [
+      "xmd-102",
+      "xmd-1020"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:xmd-1020_firmware:10.059:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments XMD-1020 firmware 10.059",
+    "runs_on": [
+      "xmd-102",
+      "xmd-1020"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:xmd-1020_firmware:11.005:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments XMD-1020 firmware 11.005",
+    "runs_on": [
+      "xmd-102",
+      "xmd-1020"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:xmd-1020_firmware:11.023:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments XMD-1020 firmware 11.023",
+    "runs_on": [
+      "xmd-102",
+      "xmd-1020"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:xmd-1020_firmware:11.042:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments XMD-1020 firmware 11.042",
+    "runs_on": [
+      "xmd-102",
+      "xmd-1020"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:pellimar:xmd-1020_firmware:12.001:*:*:*:*:*:*:*",
+    "title": "Pellimar Instruments XMD-1020 firmware 12.001",
+    "runs_on": [
+      "xmd-102",
+      "xmd-1020"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:cbn-3752s_firmware:3.2.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation CBN-3752S firmware 3.2.0",
+    "runs_on": [
+      "cbn-3752s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:cbn-3752s_firmware:4.0.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation CBN-3752S firmware 4.0.0",
+    "runs_on": [
+      "cbn-3752s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:cbn-3752s_firmware:5.0.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation CBN-3752S firmware 5.0.0",
+    "runs_on": [
+      "cbn-3752s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:cbn-3752s_firmware:5.1.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation CBN-3752S firmware 5.1.0",
+    "runs_on": [
+      "cbn-3752s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:cbn-3752s_firmware:5.1.1:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation CBN-3752S firmware 5.1.1",
+    "runs_on": [
+      "cbn-3752s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:cbn-3752s_firmware:5.1.2:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation CBN-3752S firmware 5.1.2",
+    "runs_on": [
+      "cbn-3752s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:cbn-3752s_firmware:6.0.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation CBN-3752S firmware 6.0.0",
+    "runs_on": [
+      "cbn-3752s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:cbn-3752s_firmware:7.0.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation CBN-3752S firmware 7.0.0",
+    "runs_on": [
+      "cbn-3752s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:nln-3360_firmware:2.2.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation NLN-3360 firmware 2.2.0",
+    "runs_on": [
+      "nln-3360"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:nln-3360_firmware:2.2.2:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation NLN-3360 firmware 2.2.2",
+    "runs_on": [
+      "nln-3360"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:nln-3360_firmware:2.3.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation NLN-3360 firmware 2.3.0",
+    "runs_on": [
+      "nln-3360"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:nln-3360_firmware:2.3.1:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation NLN-3360 firmware 2.3.1",
+    "runs_on": [
+      "nln-3360"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:nln-3360_firmware:3.0.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation NLN-3360 firmware 3.0.0",
+    "runs_on": [
+      "nln-3360"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:nln-3360_firmware:3.1.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation NLN-3360 firmware 3.1.0",
+    "runs_on": [
+      "nln-3360"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:nln-3360_firmware:3.2.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation NLN-3360 firmware 3.2.0",
+    "runs_on": [
+      "nln-3360"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:nln-3360_firmware:3.3.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation NLN-3360 firmware 3.3.0",
+    "runs_on": [
+      "nln-3360"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:qx-2000_firmware:3.8.4:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation QX-2000 firmware 3.8.4",
+    "runs_on": [
+      "qx-200",
+      "qx-2000"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:qx-2000_firmware:4.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation QX-2000 firmware 4.0",
+    "runs_on": [
+      "qx-200",
+      "qx-2000"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:qx-2000_firmware:4.1.1:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation QX-2000 firmware 4.1.1",
+    "runs_on": [
+      "qx-200",
+      "qx-2000"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:qx-2000_firmware:4.1.2:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation QX-2000 firmware 4.1.2",
+    "runs_on": [
+      "qx-200",
+      "qx-2000"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:qx-2000_firmware:4.1.3:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation QX-2000 firmware 4.1.3",
+    "runs_on": [
+      "qx-200",
+      "qx-2000"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:qx-2000_firmware:4.2.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation QX-2000 firmware 4.2.0",
+    "runs_on": [
+      "qx-200",
+      "qx-2000"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:qx-2000_firmware:4.2.1:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation QX-2000 firmware 4.2.1",
+    "runs_on": [
+      "qx-200",
+      "qx-2000"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:quillmark:qx-2000_firmware:5.0:*:*:*:*:*:*:*",
+    "title": "Quillmark Automation QX-2000 firmware 5.0",
+    "runs_on": [
+      "qx-200",
+      "qx-2000"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:gm-511_firmware:3.2.1:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation GM-511 firmware 3.2.1",
+    "runs_on": [
+      "gm-511"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:gm-511_firmware:3.3.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation GM-511 firmware 3.3.0",
+    "runs_on": [
+      "gm-511"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:gm-511_firmware:4.0.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation GM-511 firmware 4.0.0",
+    "runs_on": [
+      "gm-511"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:gm-511_firmware:4.0.1:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation GM-511 firmware 4.0.1",
+    "runs_on": [
+      "gm-511"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:gm-511_firmware:4.0.3:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation GM-511 firmware 4.0.3",
+    "runs_on": [
+      "gm-511"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:gm-511_firmware:4.0.4:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation GM-511 firmware 4.0.4",
+    "runs_on": [
+      "gm-511"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:gm-511_firmware:4.1.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation GM-511 firmware 4.1.0",
+    "runs_on": [
+      "gm-511"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:gm-511_firmware:4.1.2:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation GM-511 firmware 4.1.2",
+    "runs_on": [
+      "gm-511"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:ly-1650_firmware:1.0.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation LY-1650 firmware 1.0.0",
+    "runs_on": [
+      "ly-165",
+      "ly-1650"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:ly-1650_firmware:2.0.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation LY-1650 firmware 2.0.0",
+    "runs_on": [
+      "ly-165",
+      "ly-1650"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:ly-1650_firmware:3.0.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation LY-1650 firmware 3.0.0",
+    "runs_on": [
+      "ly-165",
+      "ly-1650"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:ly-1650_firmware:3.0.2:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation LY-1650 firmware 3.0.2",
+    "runs_on": [
+      "ly-165",
+      "ly-1650"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:ly-1650_firmware:3.0.4:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation LY-1650 firmware 3.0.4",
+    "runs_on": [
+      "ly-165",
+      "ly-1650"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:ly-1650_firmware:3.1.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation LY-1650 firmware 3.1.0",
+    "runs_on": [
+      "ly-165",
+      "ly-1650"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:ly-1650_firmware:3.1.1:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation LY-1650 firmware 3.1.1",
+    "runs_on": [
+      "ly-165",
+      "ly-1650"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:ly-1650_firmware:3.2.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation LY-1650 firmware 3.2.0",
+    "runs_on": [
+      "ly-165",
+      "ly-1650"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:st-6187_firmware:1.3.2:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation ST-6187 firmware 1.3.2",
+    "runs_on": [
+      "st-6187"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:st-6187_firmware:1.3.4:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation ST-6187 firmware 1.3.4",
+    "runs_on": [
+      "st-6187"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:st-6187_firmware:1.3.5:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation ST-6187 firmware 1.3.5",
+    "runs_on": [
+      "st-6187"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:st-6187_firmware:1.4.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation ST-6187 firmware 1.4.0",
+    "runs_on": [
+      "st-6187"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:st-6187_firmware:1.5.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation ST-6187 firmware 1.5.0",
+    "runs_on": [
+      "st-6187"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:st-6187_firmware:2.0.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation ST-6187 firmware 2.0.0",
+    "runs_on": [
+      "st-6187"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:st-6187_firmware:2.0.2:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation ST-6187 firmware 2.0.2",
+    "runs_on": [
+      "st-6187"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:st-6187_firmware:3.0.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation ST-6187 firmware 3.0.0",
+    "runs_on": [
+      "st-6187"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:tt-6228_firmware:3.0.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation TT-6228 firmware 3.0.0",
+    "runs_on": [
+      "tt-6228"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:tt-6228_firmware:3.1.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation TT-6228 firmware 3.1.0",
+    "runs_on": [
+      "tt-6228"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:tt-6228_firmware:3.2.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation TT-6228 firmware 3.2.0",
+    "runs_on": [
+      "tt-6228"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:tt-6228_firmware:3.2.2:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation TT-6228 firmware 3.2.2",
+    "runs_on": [
+      "tt-6228"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:tt-6228_firmware:3.3.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation TT-6228 firmware 3.3.0",
+    "runs_on": [
+      "tt-6228"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:tt-6228_firmware:3.4.0:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation TT-6228 firmware 3.4.0",
+    "runs_on": [
+      "tt-6228"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:tt-6228_firmware:3.4.1:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation TT-6228 firmware 3.4.1",
+    "runs_on": [
+      "tt-6228"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:sundermere:tt-6228_firmware:3.4.3:*:*:*:*:*:*:*",
+    "title": "Sundermere Automation TT-6228 firmware 3.4.3",
+    "runs_on": [
+      "tt-6228"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:kam-2828_firmware:1.1.1:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric KAM-2828 firmware 1.1.1",
+    "runs_on": [
+      "kam-2828"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:kam-2828_firmware:2.0.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric KAM-2828 firmware 2.0.0",
+    "runs_on": [
+      "kam-2828"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:kam-2828_firmware:3.0.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric KAM-2828 firmware 3.0.0",
+    "runs_on": [
+      "kam-2828"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:kam-2828_firmware:4.0.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric KAM-2828 firmware 4.0.0",
+    "runs_on": [
+      "kam-2828"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:kam-2828_firmware:5.0.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric KAM-2828 firmware 5.0.0",
+    "runs_on": [
+      "kam-2828"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:kam-2828_firmware:5.0.2:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric KAM-2828 firmware 5.0.2",
+    "runs_on": [
+      "kam-2828"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:kam-2828_firmware:6.0.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric KAM-2828 firmware 6.0.0",
+    "runs_on": [
+      "kam-2828"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:kam-2828_firmware:6.1.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric KAM-2828 firmware 6.1.0",
+    "runs_on": [
+      "kam-2828"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:mxn-7781_firmware:2.2.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric MXN-7781 firmware 2.2.0",
+    "runs_on": [
+      "mxn-7781"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:mxn-7781_firmware:2.3.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric MXN-7781 firmware 2.3.0",
+    "runs_on": [
+      "mxn-7781"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:mxn-7781_firmware:2.3.1:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric MXN-7781 firmware 2.3.1",
+    "runs_on": [
+      "mxn-7781"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:mxn-7781_firmware:2.3.2:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric MXN-7781 firmware 2.3.2",
+    "runs_on": [
+      "mxn-7781"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:mxn-7781_firmware:2.3.4:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric MXN-7781 firmware 2.3.4",
+    "runs_on": [
+      "mxn-7781"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:mxn-7781_firmware:3.0.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric MXN-7781 firmware 3.0.0",
+    "runs_on": [
+      "mxn-7781"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:mxn-7781_firmware:4.0.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric MXN-7781 firmware 4.0.0",
+    "runs_on": [
+      "mxn-7781"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:mxn-7781_firmware:4.0.1:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric MXN-7781 firmware 4.0.1",
+    "runs_on": [
+      "mxn-7781"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:plj-3664_firmware:2.1.2:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric PLJ-3664 firmware 2.1.2",
+    "runs_on": [
+      "plj-3664"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:plj-3664_firmware:2.2.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric PLJ-3664 firmware 2.2.0",
+    "runs_on": [
+      "plj-3664"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:plj-3664_firmware:2.3.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric PLJ-3664 firmware 2.3.0",
+    "runs_on": [
+      "plj-3664"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:plj-3664_firmware:2.4.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric PLJ-3664 firmware 2.4.0",
+    "runs_on": [
+      "plj-3664"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:plj-3664_firmware:3.0.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric PLJ-3664 firmware 3.0.0",
+    "runs_on": [
+      "plj-3664"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:plj-3664_firmware:3.0.1:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric PLJ-3664 firmware 3.0.1",
+    "runs_on": [
+      "plj-3664"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:plj-3664_firmware:3.0.2:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric PLJ-3664 firmware 3.0.2",
+    "runs_on": [
+      "plj-3664"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:plj-3664_firmware:3.0.3:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric PLJ-3664 firmware 3.0.3",
+    "runs_on": [
+      "plj-3664"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:ra-9470_firmware:3.0.2:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric RA-9470 firmware 3.0.2",
+    "runs_on": [
+      "ra-947",
+      "ra-9470"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:ra-9470_firmware:3.0.3:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric RA-9470 firmware 3.0.3",
+    "runs_on": [
+      "ra-947",
+      "ra-9470"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:ra-9470_firmware:3.0.5:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric RA-9470 firmware 3.0.5",
+    "runs_on": [
+      "ra-947",
+      "ra-9470"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:ra-9470_firmware:3.0.6:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric RA-9470 firmware 3.0.6",
+    "runs_on": [
+      "ra-947",
+      "ra-9470"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:ra-9470_firmware:3.1.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric RA-9470 firmware 3.1.0",
+    "runs_on": [
+      "ra-947",
+      "ra-9470"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:ra-9470_firmware:3.2.0:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric RA-9470 firmware 3.2.0",
+    "runs_on": [
+      "ra-947",
+      "ra-9470"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:ra-9470_firmware:3.2.2:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric RA-9470 firmware 3.2.2",
+    "runs_on": [
+      "ra-947",
+      "ra-9470"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:tarnhollow:ra-9470_firmware:3.2.4:*:*:*:*:*:*:*",
+    "title": "Tarnhollow Electric RA-9470 firmware 3.2.4",
+    "runs_on": [
+      "ra-947",
+      "ra-9470"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:bnc-5513_firmware:25.035:*:*:*:*:*:*:*",
+    "title": "Veridane Controls BNC-5513 firmware 25.035",
+    "runs_on": [
+      "bnc-5513"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:bnc-5513_firmware:25.042:*:*:*:*:*:*:*",
+    "title": "Veridane Controls BNC-5513 firmware 25.042",
+    "runs_on": [
+      "bnc-5513"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:bnc-5513_firmware:26.007:*:*:*:*:*:*:*",
+    "title": "Veridane Controls BNC-5513 firmware 26.007",
+    "runs_on": [
+      "bnc-5513"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:bnc-5513_firmware:26.019:*:*:*:*:*:*:*",
+    "title": "Veridane Controls BNC-5513 firmware 26.019",
+    "runs_on": [
+      "bnc-5513"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:bnc-5513_firmware:26.025:*:*:*:*:*:*:*",
+    "title": "Veridane Controls BNC-5513 firmware 26.025",
+    "runs_on": [
+      "bnc-5513"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:bnc-5513_firmware:26.028:*:*:*:*:*:*:*",
+    "title": "Veridane Controls BNC-5513 firmware 26.028",
+    "runs_on": [
+      "bnc-5513"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:bnc-5513_firmware:26.034:*:*:*:*:*:*:*",
+    "title": "Veridane Controls BNC-5513 firmware 26.034",
+    "runs_on": [
+      "bnc-5513"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:bnc-5513_firmware:26.052:*:*:*:*:*:*:*",
+    "title": "Veridane Controls BNC-5513 firmware 26.052",
+    "runs_on": [
+      "bnc-5513"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:je-280_firmware:14.033:*:*:*:*:*:*:*",
+    "title": "Veridane Controls JE-280 firmware 14.033",
+    "runs_on": [
+      "je-280"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:je-280_firmware:14.040:*:*:*:*:*:*:*",
+    "title": "Veridane Controls JE-280 firmware 14.040",
+    "runs_on": [
+      "je-280"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:je-280_firmware:14.049:*:*:*:*:*:*:*",
+    "title": "Veridane Controls JE-280 firmware 14.049",
+    "runs_on": [
+      "je-280"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:je-280_firmware:14.055:*:*:*:*:*:*:*",
+    "title": "Veridane Controls JE-280 firmware 14.055",
+    "runs_on": [
+      "je-280"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:je-280_firmware:15.001:*:*:*:*:*:*:*",
+    "title": "Veridane Controls JE-280 firmware 15.001",
+    "runs_on": [
+      "je-280"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:je-280_firmware:15.017:*:*:*:*:*:*:*",
+    "title": "Veridane Controls JE-280 firmware 15.017",
+    "runs_on": [
+      "je-280"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:je-280_firmware:15.018:*:*:*:*:*:*:*",
+    "title": "Veridane Controls JE-280 firmware 15.018",
+    "runs_on": [
+      "je-280"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:je-280_firmware:15.033:*:*:*:*:*:*:*",
+    "title": "Veridane Controls JE-280 firmware 15.033",
+    "runs_on": [
+      "je-280"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:ug-4690_firmware:27.038:*:*:*:*:*:*:*",
+    "title": "Veridane Controls UG-4690 firmware 27.038",
+    "runs_on": [
+      "ug-469",
+      "ug-4690"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:ug-4690_firmware:27.048:*:*:*:*:*:*:*",
+    "title": "Veridane Controls UG-4690 firmware 27.048",
+    "runs_on": [
+      "ug-469",
+      "ug-4690"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:ug-4690_firmware:27.049:*:*:*:*:*:*:*",
+    "title": "Veridane Controls UG-4690 firmware 27.049",
+    "runs_on": [
+      "ug-469",
+      "ug-4690"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:ug-4690_firmware:27.054:*:*:*:*:*:*:*",
+    "title": "Veridane Controls UG-4690 firmware 27.054",
+    "runs_on": [
+      "ug-469",
+      "ug-4690"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:ug-4690_firmware:27.063:*:*:*:*:*:*:*",
+    "title": "Veridane Controls UG-4690 firmware 27.063",
+    "runs_on": [
+      "ug-469",
+      "ug-4690"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:ug-4690_firmware:27.066:*:*:*:*:*:*:*",
+    "title": "Veridane Controls UG-4690 firmware 27.066",
+    "runs_on": [
+      "ug-469",
+      "ug-4690"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:ug-4690_firmware:27.074:*:*:*:*:*:*:*",
+    "title": "Veridane Controls UG-4690 firmware 27.074",
+    "runs_on": [
+      "ug-469",
+      "ug-4690"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:ug-4690_firmware:27.094:*:*:*:*:*:*:*",
+    "title": "Veridane Controls UG-4690 firmware 27.094",
+    "runs_on": [
+      "ug-469",
+      "ug-4690"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:wp-6961a_firmware:18.040:*:*:*:*:*:*:*",
+    "title": "Veridane Controls WP-6961A firmware 18.040",
+    "runs_on": [
+      "wp-6961a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:wp-6961a_firmware:18.043:*:*:*:*:*:*:*",
+    "title": "Veridane Controls WP-6961A firmware 18.043",
+    "runs_on": [
+      "wp-6961a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:wp-6961a_firmware:18.050:*:*:*:*:*:*:*",
+    "title": "Veridane Controls WP-6961A firmware 18.050",
+    "runs_on": [
+      "wp-6961a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:wp-6961a_firmware:18.055:*:*:*:*:*:*:*",
+    "title": "Veridane Controls WP-6961A firmware 18.055",
+    "runs_on": [
+      "wp-6961a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:wp-6961a_firmware:19.007:*:*:*:*:*:*:*",
+    "title": "Veridane Controls WP-6961A firmware 19.007",
+    "runs_on": [
+      "wp-6961a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:wp-6961a_firmware:19.019:*:*:*:*:*:*:*",
+    "title": "Veridane Controls WP-6961A firmware 19.019",
+    "runs_on": [
+      "wp-6961a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:wp-6961a_firmware:19.024:*:*:*:*:*:*:*",
+    "title": "Veridane Controls WP-6961A firmware 19.024",
+    "runs_on": [
+      "wp-6961a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:veridane:wp-6961a_firmware:20.009:*:*:*:*:*:*:*",
+    "title": "Veridane Controls WP-6961A firmware 20.009",
+    "runs_on": [
+      "wp-6961a"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:jkn-1388e_firmware:2.0:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments JKN-1388E firmware 2.0",
+    "runs_on": [
+      "jkn-1388e"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:jkn-1388e_firmware:2.3:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments JKN-1388E firmware 2.3",
+    "runs_on": [
+      "jkn-1388e"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:jkn-1388e_firmware:3.0:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments JKN-1388E firmware 3.0",
+    "runs_on": [
+      "jkn-1388e"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:jkn-1388e_firmware:3.12:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments JKN-1388E firmware 3.12",
+    "runs_on": [
+      "jkn-1388e"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:jkn-1388e_firmware:3.3:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments JKN-1388E firmware 3.3",
+    "runs_on": [
+      "jkn-1388e"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:jkn-1388e_firmware:3.6:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments JKN-1388E firmware 3.6",
+    "runs_on": [
+      "jkn-1388e"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:jkn-1388e_firmware:3.9:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments JKN-1388E firmware 3.9",
+    "runs_on": [
+      "jkn-1388e"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:jkn-1388e_firmware:4.0:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments JKN-1388E firmware 4.0",
+    "runs_on": [
+      "jkn-1388e"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:nz-1892s_firmware:6.3:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments NZ-1892S firmware 6.3",
+    "runs_on": [
+      "nz-1892s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:nz-1892s_firmware:7.0:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments NZ-1892S firmware 7.0",
+    "runs_on": [
+      "nz-1892s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:nz-1892s_firmware:8.0:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments NZ-1892S firmware 8.0",
+    "runs_on": [
+      "nz-1892s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:nz-1892s_firmware:8.1:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments NZ-1892S firmware 8.1",
+    "runs_on": [
+      "nz-1892s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:nz-1892s_firmware:8.4:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments NZ-1892S firmware 8.4",
+    "runs_on": [
+      "nz-1892s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:nz-1892s_firmware:9.0:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments NZ-1892S firmware 9.0",
+    "runs_on": [
+      "nz-1892s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:nz-1892s_firmware:9.2:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments NZ-1892S firmware 9.2",
+    "runs_on": [
+      "nz-1892s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:nz-1892s_firmware:9.3:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments NZ-1892S firmware 9.3",
+    "runs_on": [
+      "nz-1892s"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:wn-5076_firmware:5.10:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments WN-5076 firmware 5.10",
+    "runs_on": [
+      "wn-5076"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:wn-5076_firmware:5.11:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments WN-5076 firmware 5.11",
+    "runs_on": [
+      "wn-5076"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:wn-5076_firmware:5.14:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments WN-5076 firmware 5.14",
+    "runs_on": [
+      "wn-5076"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:wn-5076_firmware:5.1:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments WN-5076 firmware 5.1",
+    "runs_on": [
+      "wn-5076"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:wn-5076_firmware:5.4:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments WN-5076 firmware 5.4",
+    "runs_on": [
+      "wn-5076"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:wn-5076_firmware:5.5:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments WN-5076 firmware 5.5",
+    "runs_on": [
+      "wn-5076"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:wn-5076_firmware:5.6:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments WN-5076 firmware 5.6",
+    "runs_on": [
+      "wn-5076"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:wn-5076_firmware:5.7:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments WN-5076 firmware 5.7",
+    "runs_on": [
+      "wn-5076"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:yl-8490_firmware:2.4:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments YL-8490 firmware 2.4",
+    "runs_on": [
+      "yl-849",
+      "yl-8490"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:yl-8490_firmware:3.0:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments YL-8490 firmware 3.0",
+    "runs_on": [
+      "yl-849",
+      "yl-8490"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:yl-8490_firmware:3.1:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments YL-8490 firmware 3.1",
+    "runs_on": [
+      "yl-849",
+      "yl-8490"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:yl-8490_firmware:3.4:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments YL-8490 firmware 3.4",
+    "runs_on": [
+      "yl-849",
+      "yl-8490"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:yl-8490_firmware:3.5:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments YL-8490 firmware 3.5",
+    "runs_on": [
+      "yl-849",
+      "yl-8490"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:yl-8490_firmware:3.8:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments YL-8490 firmware 3.8",
+    "runs_on": [
+      "yl-849",
+      "yl-8490"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:yl-8490_firmware:4.0:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments YL-8490 firmware 4.0",
+    "runs_on": [
+      "yl-849",
+      "yl-8490"
+    ]
+  },
+  {
+    "cpe": "cpe:2.3:o:wexmoor:yl-8490_firmware:4.3:*:*:*:*:*:*:*",
+    "title": "Wexmoor Instruments YL-8490 firmware 4.3",
+    "runs_on": [
+      "yl-849",
+      "yl-8490"
+    ]
+  }
+]

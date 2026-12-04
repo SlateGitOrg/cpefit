@@ -1,0 +1,18 @@
+{
+  "id": "DEMO-ICSA-26-007",
+  "title": "Hard-coded credential in one firmware build",
+  "description": "Fictional advisory used to exercise the matcher.",
+  "published": "2026-07-17",
+  "configurations": [
+    {
+      "operator": "OR",
+      "negate": false,
+      "cpeMatch": [
+        {
+          "criteria": "cpe:2.3:o:pellimar:am-7861_firmware:21.007:*:*:*:*:*:*:*",
+          "vulnerable": true
+        }
+      ]
+    }
+  ]
+}

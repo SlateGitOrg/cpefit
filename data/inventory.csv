@@ -1,0 +1,901 @@
+asset_id,site,source,description
+A0001,Treatment Plant B,spreadsheet,Ostenvale Communications ZB-5521 Module FW: 2.2.0
+A0002,Remote Tank 11,spreadsheet,QUILLMARK AUTO NLN 3360 Module FW 3.3.0
+A0003,Booster Station 4,netmon,Marrowgate Controls LUT477 FW: 3.1
+A0004,Booster Station 4,netmon,CORVANE SYS TPZ-4126 HMI 23.016
+A0005,Remote Tank 11,spreadsheet,Sundermere Auto GmbH ST-6187 I/O PLC 1.5.0
+A0006,Chlorination Building,netmon,KESTRELWAY SYS EHR-5722 Module HMI V9.0
+A0007,Treatment Plant A,netmon,MARROWGATE CTRL FYY-8425 I/O 5.0
+A0008,Chlorination Building,netmon,Ostenvale Comm Ltd UT-6502 Module 3.0.0
+A0009,Treatment Plant A,spreadsheet,Kestrelway Sys Ltd EHR-5722 CPU PLC FW 8.3 REV C
+A0010,Treatment Plant B,netmon,Veridane Controls BNC-5583 FW V26.025 REV A
+A0011,Treatment Plant B,netmon,DUNMOOR TECH BNP-3902A PLC FW: 5.10
+A0012,Booster Station 4,spreadsheet,tarnhollow elec kam-2828 ethernet fw 6.0.0
+A0013,Booster Station 4,netmon,VERIDANE CTRL WP-6961A Panel FW V18.040
+A0014,Raw Water Pump Station,netmon,Veridane Controls GmbH BNC-5513 Module Module V25.035
+A0015,Chlorination Building,spreadsheet,MARROWGATE CTRL LUT-477 FW V5.0
+A0016,Treatment Plant A,spreadsheet,Quillmark Auto Inc UF-8331 Panel
+A0017,Remote Tank 11,netmon,Ostenvale Comm Ltd SG-1396A Ethernet Ethernet
+A0018,Treatment Plant B,spreadsheet,txrnhollow electric kam-2828 cpu fw: 5.0.2
+A0019,Intake Works,netmon,tarnhollow elec. inc mxn-7781 ethernet ethernet fw 2.3.0 rev. b
+A0020,Intake Works,spreadsheet,kestrelway sys nyh3149 i/o plc
+A0021,Treatment Plant B,spreadsheet,zf-7563 brindlecross industrial plc controller fw: 19.035
+A0022,Lift Station 7,spreadsheet,Sundermere Auto GmbH XR 7154 FW 4.6.9
+A0023,Clearwell,spreadsheet,Tarnhollow Electric KAM-2828 Ethernet FW V5.0.1
+A0024,Booster Station 4,netmon,quillmark auto inc uf8331
+A0025,Lift Station 7,netmon,Ostenvale Comm Ltd UT-6502 PN/DP FW: 3.0.0
+A0026,Chlorination Building,spreadsheet,FYY-8425 MARROWGATE CTRL Module FW: 7.0 REV A
+A0027,Reservoir 2,spreadsheet,Ostenvale Communications UT 6502 Ethernet FW V2.0.4
+A0028,Lift Station 7,spreadsheet,KWY Systems EHR-5722 Module Ethernet FW: 9.0 Rev. A
+A0029,Treatment Plant B,spreadsheet,Brindlxcross Ind. Inc ZF7863 FW 19.019
+A0030,Treatment Plant A,spreadsheet,RS 4830 Dunmoor Technologies FW V5.0
+A0031,Treatment Plant A,netmon,Dunmoor Technologies HG-6018 V4.7 REV A
+A0032,Reservoir 2,netmon,Sundermere Auto GmbH XR-7154 HMI CPU FW V2.3.9
+A0033,Raw Water Pump Station,netmon,SUNDERMERE AUTO GM-511 I/O 4.0.5
+A0034,Clearwell,spreadsheet,am-7861 pellimar instr controller fw: 22.002
+A0035,Reservoir 2,spreadsheet,TPZ4123 CVN Systems HMI v23.008
+A0036,Lift Station 7,spreadsheet,SUNDERMERE AUTO GM-511 Panel Ethernet FW V3.3.1
+A0037,Treatment Plant A,netmon,KESTRELWAY SYS AZ-5246 V6.5
+A0038,Treatment Plant A,netmon,sundermere auto gm-511 ethernet ethernet fw: 4.1.0
+A0039,Treatment Plant A,spreadsheet,CORVANE SYS TPZ4123 HMI v24.020
+A0040,Remote Tank 11,spreadsheet,KWY Systems NYH3149 Unit Rev A
+A0041,Treatment Plant B,netmon,veridane controls gmbh bnc 5513 i/o unit firmware 25.036
+A0042,Treatment Plant A,spreadsheet,VERIDANE CTRL PYG9475 I/O FW V3.2.6
+A0043,Intake Works,spreadsheet,Veridane Controls GmbH JE-280 firmware 14.050
+A0044,Filter Gallery,netmon,corvane sys mrl-4196a
+A0045,Chlorination Building,spreadsheet,tarnhollow electric plj-3664 firmware 3.0.4 rev b
+A0046,Remote Tank 11,spreadsheet,Pellimar Instruments RZ 6160 I/O
+A0047,Control Room,spreadsheet,Kestrelway Sys Ltd EHR-6722 FW V9.0
+A0048,Lift Station 7,spreadsheet,wexmoor instr. ltd wn 5076 5.11
+A0049,Reservoir 2,netmon,CORVANE SYS MRL4196A
+A0050,Filter Gallery,spreadsheet,wexmoor instr. ltd jkn-1388e fw 2.3 rev. c
+A0051,Filter Gallery,netmon,Veridane Controls GmbH JE-283 CPU v14.055
+A0052,Chlorination Building,spreadsheet,Sundermere Automation TT-6228 V3.4.3 REV C
+A0053,Reservoir 2,spreadsheet,Ostenvxle Comm Ltd SG 1396A
+A0054,Chlorination Building,netmon,Brindlecross Industrial RTR-8494S 18.035
+A0055,Control Room,netmon,Dunmoor Tech GmbH HG-6018 PLC FW 4.0
+A0056,Booster Station 4,netmon,BRINDLECROSS IND RJ-2149 Panel Ethernet FW 2.0.3
+A0057,Treatment Plant B,spreadsheet,MXN7781 Tarnhollow Elec. Inc v2.3.4
+A0058,Raw Water Pump Station,netmon,Ostenvale Comm Ltd UT-6502 2.0.2
+A0059,Booster Station 4,spreadsheet,corvane systems mrl 4196a controller
+A0060,Treatment Plant B,spreadsheet,bb 6699 corvane sys pn/dp ethernet fw 20.021
+A0061,Remote Tank 11,spreadsheet,Brindlecross Industrial ZF7863 CPU FW 19.019
+A0062,Clearwell,spreadsheet,Kestrelway Systems AZ-5246 FW V6.12
+A0063,Filter Gallery,spreadsheet,marrowgate controls fyy-8425 fw: 6.4
+A0064,Lift Station 7,netmon,Brindlexross Ind. Inc RTR8464S Controller 21.005
+A0065,Lift Station 7,netmon,SUNDERMERE AUTO TT 6228 v3.4.2
+A0066,Lift Station 7,spreadsheet,CORVANE SYS MRL-4196A
+A0067,Raw Water Pump Station,spreadsheet,sundexmere auto tt 6228 cpu fw 3.1.1
+A0068,Lift Station 7,spreadsheet,RJ2149 Brindlecross Industrial PLC FW 3.9.3
+A0069,Control Room,netmon,TARNHOLLOW ELEC KAM 2828 PN/DP V4.0.0
+A0070,Reservoir 2,netmon,Corvane Systems MRL-1196A I/O
+A0071,Raw Water Pump Station,netmon,FYY-8425 Marrowgate Ctrls Inc Ethernet FW: 3.4
+A0072,Remote Tank 11,spreadsheet,Quillmark Automation NLN-3360 Module v2.3.2
+A0073,Chlorination Building,spreadsheet,tarnhollow electric plj3664 controller v2.1.2
+A0074,Chlorination Building,spreadsheet,Sundermere Auto GmbH GM511 firmware 4.1.1
+A0075,Booster Station 4,netmon,Corvane Systems BB-6699 Controller FW 19.003
+A0076,Treatment Plant A,spreadsheet,Dunmoor Technologies RS-4830 FW 5.8 Rev. D
+A0077,Lift Station 7,netmon,BRINDLECROSS IND ZF-7883 I/O 18.002
+A0078,Remote Tank 11,netmon,NZ1892S Wexmoor Instruments HMI Unit 8.1
+A0079,Control Room,netmon,Wexmoor Instr. Ltd JKN 1388E CPU v3.3
+A0080,Booster Station 4,spreadsheet,Dunmoor Tech GmbH RS-4030 v5.0
+A0081,Filter Gallery,spreadsheet,Ketrelway Systems NYH-3149 REV B
+A0082,Remote Tank 11,netmon,BRINDLECROSS IND ZF 7863 PN/DP firmware 18.002
+A0083,Reservoir 2,netmon,Sundermexe Auto GmbH GM 511 PN/DP V3.2.1
+A0084,Intake Works,spreadsheet,Veridane Controls JE 280 Panel FW 15.001
+A0085,Treatment Plant A,netmon,PXLLIMAR INSTR RZ-6160
+A0086,Remote Tank 11,spreadsheet,CORVANE SYS MRL-4196A REV D
+A0087,Treatment Plant A,netmon,Sundermere Auto GmbH TT 6228 PLC v3.3.0
+A0088,Clearwell,netmon,tarnhollow elec plj3664 pn/dp plc fw 3.0.1
+A0089,Chlorination Building,netmon,MARROWGATE CTRL WH 3467 PN/DP
+A0090,Remote Tank 11,spreadsheet,Brindlecross Ind. Inc FT-2999 CPU 24.001
+A0091,Clearwell,netmon,Tarnhollow Elec. Inc MXN-7781 Ethernet Module firmware 4.0.1
+A0092,Filter Gallery,netmon,BRINDLECROSS IND RTR-8464S Unit FW 19.004
+A0093,Control Room,spreadsheet,Pelimar RZ-2160 PN/DP
+A0094,Booster Station 4,spreadsheet,QUILLMARK AUTO CBN-3752S HMI Panel FW 6.0.1
+A0095,Control Room,netmon,Marrowgate Controls FYY 8425 PN/DP Unit V6.6
+A0096,Remote Tank 11,netmon,brindlecross industrial zf-7863 hmi pn/dp fw: 17.006
+A0097,Booster Station 4,netmon,Wexmoor Instruments JKN1388E CPU firmware 3.9 Rev A
+A0098,Filter Gallery,spreadsheet,Tarnhollow Electric PLJ-3964 2.2.0
+A0099,Lift Station 7,netmon,Kestrelway Systems AZ-5446 v6.2
+A0100,Chlorination Building,netmon,OSTENVALE COMM UT 65020 Module FW V3.7.0
+A0101,Booster Station 4,spreadsheet,Tarnhollow Electric KAM-28280 V2.0.1
+A0102,Treatment Plant B,netmon,Dunmoor Tech GmbH RS4830 CPU FW: 5.0
+A0103,Booster Station 4,spreadsheet,PELLIMAR INSTR JN-2513A Ethernet CPU FW: 18.008
+A0104,Clearwell,spreadsheet,Marrowgate Ctrls Inc LUT477 HMI 3.4
+A0105,Lift Station 7,netmon,Pellimar RZ6160 PLC
+A0106,Control Room,spreadsheet,ST-6187 SUNDERMERE AUTO I/O V1.3.3
+A0107,Raw Water Pump Station,spreadsheet,OSTENVALE COMM UT-6502 Controller firmware 4.0.2
+A0108,Intake Works,netmon,CVN Systems MRL4196A I/O
+A0109,Control Room,spreadsheet,Pellimar Instruments AM-7861 FW 20.015
+A0110,Raw Water Pump Station,netmon,BRINDLECROSS IND ZF7863 v19.019
+A0111,Lift Station 7,spreadsheet,WEZMOOR INSTR NZ1892S I/O I/O FW: 7.1
+A0112,Reservoir 2,spreadsheet,AZ-5246 Kestrelway Systems Module HMI v6.6
+A0113,Control Room,netmon,AM7861 Pellimar 21.007 Rev. B
+A0114,Treatment Plant A,netmon,BRINDLECROSS IND FT2999 Unit PLC FW: 24.022
+A0115,Raw Water Pump Station,netmon,sundermere auto gmbh gm-511 panel firmware 4.1.2
+A0116,Lift Station 7,spreadsheet,Pellimar JN2513A Controller 17.047
+A0117,Filter Gallery,netmon,BRINDLECROSS IND FT2999 Ethernet V25.001
+A0118,Chlorination Building,netmon,Brindlecross Industrial ZF-7863 Ethernet FW 17.014
+A0119,Booster Station 4,spreadsheet,SUNDEMERE AUTO GM511 Unit HMI FW: 4.0.2
+A0120,Remote Tank 11,netmon,Sundermere Auto GmbH TT-6228 Controller 3.1.0
+A0121,Chlorination Building,spreadsheet,Ostenvale Comm Ltd SG1396A
+A0122,Booster Station 4,netmon,Kestrelway Sys Ltd EHR5722 v8.0
+A0123,Treatment Plant B,spreadsheet,Dunmoor Technologies RS4830 I/O v4.7
+A0124,Booster Station 4,netmon,QUILLMARK AUTO CBN 3752S CPU PLC FW: 5.1.2
+A0125,Remote Tank 11,spreadsheet,pellimar xmd1020 i/o 11.023
+A0126,Control Room,spreadsheet,ostenvale communications sg 1396a panel
+A0127,Lift Station 7,spreadsheet,tarnholxow electric kam 2828 5.0.2
+A0128,Lift Station 7,netmon,Ostenvale Communications UT6502 FW V4.1.0
+A0129,Control Room,netmon,Ostenvale Comm Ltd UE7834 CPU v5.5.0
+A0130,Chlorination Building,netmon,Ostenvale Communications ZB-5521 1.0.3
+A0131,Booster Station 4,netmon,KESTRELWAY SYS AZ5246 Controller Module v6.10
+A0132,Control Room,netmon,TT6228 Sundermere Automation firmware 3.2.2
+A0133,Clearwell,netmon,Quillmark Automation NLN33600 5.0.4
+A0134,Reservoir 2,spreadsheet,dunmoor tech gmbh bnp-3962a i/o plc fw 5.7
+A0135,Lift Station 7,spreadsheet,AM-7861 Pellimar FW 21.007
+A0136,Reservoir 2,spreadsheet,TARNHOLLOW ELEC KAM2828 PN/DP V3.0.0
+A0137,Booster Station 4,spreadsheet,MARROWGATE CTRL WH-3427 Controller
+A0138,Reservoir 2,netmon,RS4830 Dunmoor Tech GmbH I/O FW: 4.7
+A0139,Reservoir 2,netmon,Dunmoor Technologies HG-6018 CPU FW V3.6 Rev. D
+A0140,Booster Station 4,spreadsheet,Wexmoor Instruments JKN-1388E V4.1
+A0141,Filter Gallery,spreadsheet,Brindlecross Ind. Inc ZF7863 HMI 19.009
+A0142,Intake Works,netmon,BB6699 CORVANE SYS PLC firmware 20.005
+A0143,Chlorination Building,spreadsheet,Dunmoor Technologies HG-7018 firmware 3.6
+A0144,Booster Station 4,netmon,QUILLMARK AUTO CBN-3552S Controller firmware 5.1.1
+A0145,Lift Station 7,spreadsheet,kam-2828 tarnhollow electric unit fw 5.0.2
+A0146,Raw Water Pump Station,netmon,OSTENVALE COMM SG-1396A
+A0147,Reservoir 2,spreadsheet,Sundermere Auto GmbH TT 6228 Controller firmware 3.4.2
+A0148,Control Room,spreadsheet,marrowgate controls wh 3467 pn/dp
+A0149,Treatment Plant B,spreadsheet,Tarnhollow Electric MXN-7781 Ethernet firmware 4.0.1
+A0150,Remote Tank 11,netmon,Brindlecross Ind. Inc FT 2999 firmware 23.015
+A0151,Booster Station 4,spreadsheet,Wexmoor Instruments NZ-1892S FW: 6.3
+A0152,Reservoir 2,netmon,Wexmoor Instruments NZ 1892S V9.2 REV B
+A0153,Chlorination Building,spreadsheet,brindlecross industrial rj 2149 pn/dp fw v2.0.8
+A0154,Control Room,netmon,Dunmoxr Technologies CC-6580 PN/DP FW 2.15
+A0155,Filter Gallery,spreadsheet,Tarnhollow Electric KAM 2828 Ethernet Ethernet FW 6.1.1
+A0156,Chlorination Building,netmon,Brindlecross Ind. Inc FT-2999 24.022
+A0157,Chlorination Building,spreadsheet,Dunmoor Tech GmbH PG6564 Ethernet V5.3.8
+A0158,Booster Station 4,spreadsheet,Brindlecross Ind. Inc ZF7863 HMI 17.010
+A0159,Filter Gallery,spreadsheet,Brindlecross Industrial ZF-7869 FW V17.005
+A0160,Lift Station 7,spreadsheet,pellimar instruments rz-6160 controller
+A0161,Remote Tank 11,spreadsheet,Marowgate Controls WH-3463 PN/DP
+A0162,Control Room,netmon,Kestrelway Systems NYH-3179 PLC PN/DP
+A0163,Chlorination Building,netmon,Tarnhollxw Elec. Inc KAM-2828 4.0.1
+A0164,Clearwell,netmon,MARROWGATE CTRL WH-3467 Module
+A0165,Treatment Plant B,netmon,wexmoor instruments wn 5076 5.8
+A0166,Control Room,netmon,SUNDERMERE AUTO ST 6187 3.0.0 Rev. B
+A0167,Treatment Plant B,spreadsheet,Marrowgate Ctrls Inc WH-3467 Unit REV D
+A0168,Clearwell,netmon,Tarnhollow Electric MXN 7781 Module PLC FW: 2.3.2
+A0169,Treatment Plant A,netmon,QMK Automation NLN-3370 Ethernet 3.1.0
+A0170,Chlorination Building,spreadsheet,KESTRELWAY SYS EHR-5722 Module FW V8.2
+A0171,Reservoir 2,spreadsheet,Brindlecross Ind. Inc ACW5580 HMI I/O V31.022
+A0172,Intake Works,spreadsheet,ostenvale comm ltd ut-6542 i/o pn/dp fw 3.0.0
+A0173,Reservoir 2,netmon,Ostenvale Comm Ltd UT 65020 Controller I/O FW: 4.5.4
+A0174,Clearwell,netmon,Wexmoor Instruments ZG-5819 Unit HMI firmware 3.4.6
+A0175,Control Room,spreadsheet,Quillmark Automation DY-3073 Module FW V4.7.0
+A0176,Remote Tank 11,netmon,CORVANE SYS BB-6699 20.041
+A0177,Booster Station 4,netmon,sundermere auto tt-6228 fw: 3.2.0
+A0178,Raw Water Pump Station,netmon,QMK Automation NLN3360 CPU Unit V2.2.2
+A0179,Lift Station 7,netmon,CVN Systems MRL-4196A Unit
+A0180,Control Room,netmon,Veridane Controls PYG-9475 FW 4.8.8
+A0181,Remote Tank 11,spreadsheet,Quillmark Automation QX2000 I/O V4.2.0
+A0182,Intake Works,spreadsheet,Brindlecross Ind. Inc RTR8464S firmware 21.024
+A0183,Treatment Plant A,netmon,KAM-2828 TARNHOLLOW ELEC 3.0.0
+A0184,Intake Works,netmon,Wexmoor Instruments NZ-1892S 7.0
+A0185,Clearwell,spreadsheet,Quillmark Automation NLN 3360 I/O v2.3.0
+A0186,Raw Water Pump Station,spreadsheet,Corane Systems TPZ 4123 23.016
+A0187,Remote Tank 11,netmon,Ostenvale Communications SG1396A Ethernet
+A0188,Lift Station 7,netmon,Taxnhollow Elec. Inc KAM-2828 CPU FW 6.0.0
+A0189,Booster Station 4,netmon,Brindlecross Industrial RTR-8464S I/O Unit FW V18.035
+A0190,Clearwell,netmon,wexmoor instr wn5076 module v5.4
+A0191,Treatment Plant A,netmon,DUNMOOR TECH BNP 3962A I/O V5.5
+A0192,Intake Works,spreadsheet,HG-6018 Dunmoor Technologies FW: 4.2
+A0193,Intake Works,spreadsheet,marrowgate ctrls inc lut-477 cpu panel v6.1
+A0194,Reservoir 2,netmon,kestrelway sys ltd ehr-5722 plc panel v7.1
+A0195,Booster Station 4,netmon,Marrowgate Ctrls Inc LUT 477 CPU FW 3.4
+A0196,Remote Tank 11,netmon,KESTRELWAY SYS AZ5246 firmware 6.4
+A0197,Intake Works,spreadsheet,ZB5521 Ostenvale Comm Ltd Module HMI FW V2.0.0
+A0198,Chlorination Building,netmon,ZB 5521 Ostenvale Communications V2.1.0
+A0199,Filter Gallery,spreadsheet,Pellimar Instruments JN-2513A PLC HMI V18.026
+A0200,Control Room,spreadsheet,Sundermere Auto GmbH GM-511 v4.0.3
+A0201,Reservoir 2,netmon,CVN Systems MRL 4196A I/O
+A0202,Remote Tank 11,netmon,SUNDERMERE AUTO TT6228 Controller Module v3.2.2
+A0203,Control Room,spreadsheet,Kestrelway Sys Ltd NYH-3149 PLC
+A0204,Filter Gallery,spreadsheet,Tarnhollow Electric FCB 2307 FW: 2.6.6
+A0205,Control Room,spreadsheet,TARNHOLLOW ELEC PLJ 3664 FW 3.0.0
+A0206,Remote Tank 11,netmon,Veridane Controls GmbH WP 6961A Controller 19.019
+A0207,Control Room,spreadsheet,Pellimar AM-7861 FW: 21.039
+A0208,Filter Gallery,spreadsheet,dunmoor technologies rs-4030 unit v5.0
+A0209,Clearwell,netmon,pellimar am7861 pn/dp v22.020
+A0210,Clearwell,netmon,Tarnhollow Electric KAM-2828 Controller FW: 5.0.0
+A0211,Lift Station 7,spreadsheet,Tarnhollow Elec. Inc MXN-7781 Ethernet firmware 2.3.1
+A0212,Chlorination Building,netmon,Tarnhollow Elec. Inc MXN7781 Ethernet V4.0.0
+A0213,Chlorination Building,netmon,BRINDLECROSS IND FT-2999 Unit PLC firmware 24.028 Rev C
+A0214,Control Room,netmon,Sundermere Automation ST 6187 Ethernet FW V3.0.0
+A0215,Filter Gallery,netmon,Marrowgate Ctrls Inc LUT-477 PN/DP FW: 5.4
+A0216,Filter Gallery,netmon,TARNHOLLOW ELEC FCB 2307 FW 5.1.0
+A0217,Clearwell,spreadsheet,Pexlimar AM7861 I/O v21.039
+A0218,Treatment Plant B,netmon,PELLIMAR INSTR RZ-6160 Module PLC
+A0219,Remote Tank 11,spreadsheet,GM-511 Sundermere Auto GmbH Panel v4.0.3
+A0220,Raw Water Pump Station,spreadsheet,CVN Systems BB-6699 Controller CPU FW 19.003 Rev D
+A0221,Control Room,netmon,Tarnhollow Elec. Inc PLJ 3664 3.0.1
+A0222,Booster Station 4,netmon,DUNMOOR TECH HG-6018 Panel Unit FW V4.2
+A0223,Treatment Plant A,netmon,Tarxhollow Electric MXN7781 I/O FW: 3.0.0
+A0224,Filter Gallery,netmon,AM 7861 PELLIMAR INSTR CPU Module FW V21.007
+A0225,Clearwell,spreadsheet,Pellimar Instruments RZ-6160 PLC
+A0226,Filter Gallery,spreadsheet,marrowgate ctrl lut-477 plc fw v6.1
+A0227,Filter Gallery,spreadsheet,Sundermere Automation TT 6228 FW V3.4.1
+A0228,Raw Water Pump Station,netmon,Tarnhollow Electric PLJ3664 I/O FW: 2.1.2
+A0229,Raw Water Pump Station,spreadsheet,Brindlcross Ind. Inc ZF-7863 HMI FW V18.002
+A0230,Lift Station 7,netmon,Pellimar Instruments RZ-6160
+A0231,Treatment Plant A,netmon,TARNHOLLOW ELEC RA-947 PLC firmware 3.0.6 REV D
+A0232,Clearwell,spreadsheet,Veridane Controls GmbH BNC-5513 V25.042
+A0233,Reservoir 2,spreadsheet,Tarnhollow Electric PLJ-3664 FW V3.0.4
+A0234,Remote Tank 11,netmon,TARNHOLLOW ELEC RA947 HMI 3.0.3
+A0235,Reservoir 2,netmon,Dunmoor Technologies RS4830 I/O FW V5.0
+A0236,Lift Station 7,spreadsheet,Marrowgate Controls LUT 477 CPU 6.1
+A0237,Treatment Plant A,spreadsheet,Brindlecross Industrial FT-2999 I/O FW 24.023
+A0238,Reservoir 2,spreadsheet,QMK Automation CBN-3752S PLC PLC FW 6.0.0
+A0239,Control Room,spreadsheet,Kestrelway Sys Ltd NYH-3149 Rev A
+A0240,Raw Water Pump Station,netmon,PELLIMAR INSTR RZ-6160 PLC
+A0241,Filter Gallery,spreadsheet,Quillmark Auto Inc UF-8331 Ethernet
+A0242,Reservoir 2,spreadsheet,Wexmoor Instr. Ltd WN 5076 Unit FW 5.10
+A0243,Booster Station 4,netmon,JE280 Veridane Controls GmbH Panel v15.018
+A0244,Reservoir 2,netmon,WEXMOOR INSTR NZ-1892S Ethernet 8.5 Rev. A
+A0245,Remote Tank 11,netmon,Kestrelway Systems NYH 3149 PN/DP PLC
+A0246,Booster Station 4,netmon,Wexmoor Instr. Ltd WN 5076 HMI FW 5.7
+A0247,Remote Tank 11,netmon,Sundermere Auto GmbH GM511 v4.1.3
+A0248,Treatment Plant B,spreadsheet,sundermere auto tt-6228 controller unit 3.3.0
+A0249,Booster Station 4,spreadsheet,fun-1320 ostenvle communications controller 2.1.0
+A0250,Reservoir 2,netmon,Ostenvale Communications SG 1396A Ethernet
+A0251,Lift Station 7,spreadsheet,VERIDANE CTRL WP6961A I/O 18.050
+A0252,Lift Station 7,netmon,Brindlecross Industrial ACW558 I/O firmware 28.031
+A0253,Filter Gallery,spreadsheet,KESTRELWAY SYS NYH-3149 Controller
+A0254,Chlorination Building,spreadsheet,kestrelway sys ahl 1429 fw v2.7.8
+A0255,Intake Works,netmon,Marrowgate Controls FYY8425 PN/DP V3.5
+A0256,Intake Works,netmon,Brindlecross Industrial ACW-5580 v28.028
+A0257,Remote Tank 11,netmon,PG6564 DUNMOOR TECH Module FW V2.1.5
+A0258,Control Room,spreadsheet,Ostenvale Communications SG-1396A
+A0259,Control Room,netmon,cvn systems bb6699 cpu v16.034
+A0260,Lift Station 7,spreadsheet,Wexmoor Instr. Ltd NZ-1892S Controller HMI v8.0
+A0261,Intake Works,netmon,CVN Systems ZTR-510 Ethernet 29.058
+A0262,Filter Gallery,netmon,dunmoor tech gmbh bnp-5962a i/o panel 5.6
+A0263,Clearwell,spreadsheet,Ostenvale Comm Ltd ZB-5521 CPU firmware 2.0.0
+A0264,Filter Gallery,spreadsheet,WEXMOOR INSTR WN-5076 Controller Ethernet 5.11
+A0265,Raw Water Pump Station,netmon,PELLIMAR INSTR RZ-6160 Panel REV A
+A0266,Chlorination Building,netmon,pellimar instr am7861 hmi plc 23.005
+A0267,Chlorination Building,netmon,VERIDANE CTRL WP6961A V18.055
+A0268,Clearwell,netmon,Ostenvale Communications UT 65020 v2.0.1
+A0269,Lift Station 7,spreadsheet,Quillmark Automation UF8331 Controller
+A0270,Treatment Plant B,spreadsheet,Veridane Controls GmbH WP-6961A CPU 18.044
+A0271,Filter Gallery,netmon,Sundermere Automation TT-6228 3.3.0
+A0272,Chlorination Building,netmon,OSTENVALE COMM UT-6502 Controller FW: 4.0.3
+A0273,Clearwell,netmon,Pellimar Instruments JN2513A 17.029
+A0274,Treatment Plant B,spreadsheet,PELLIMAR INSTR AM-7861 Panel Module v21.007
+A0275,Treatment Plant A,spreadsheet,EHR 5722 Kestrelway Sys Ltd HMI FW V7.1
+A0276,Reservoir 2,spreadsheet,tarnhollow elec. inc fcb-2307 module fw: 4.8.0 rev c
+A0277,Treatment Plant A,spreadsheet,Pellimr JN 2513A Module 18.026 Rev. A
+A0278,Lift Station 7,spreadsheet,cvn systems bb-6899 hmi fw 20.041
+A0279,Lift Station 7,spreadsheet,mxn-7781 tarnhollow electric cpu v4.0.2
+A0280,Treatment Plant B,netmon,Tarnhollow Elec. Inc KAM2828 FW 3.0.0
+A0281,Reservoir 2,netmon,Veridane Controls GmbH UG 469 FW: 27.048
+A0282,Reservoir 2,spreadsheet,Dunmoor Technologies HG6018 Unit FW V3.6
+A0283,Raw Water Pump Station,spreadsheet,tarnhollow elec. inc mxn-9781 fw v4.0.0
+A0284,Control Room,netmon,Veridane Controls JE280 PN/DP Ethernet 14.049
+A0285,Treatment Plant B,netmon,QMK Automation NLN-3360 PN/DP FW 2.2.1
+A0286,Control Room,netmon,CORVANE SYS BB6699 Panel FW: 20.021
+A0287,Treatment Plant A,spreadsheet,Veridane Controls GmbH WP-6961A Ethernet FW 18.040
+A0288,Filter Gallery,spreadsheet,KESTRELWAY SYS LAF 9250 Unit FW V3.9
+A0289,Filter Gallery,spreadsheet,Marrowgate Controls LUT477 FW: 5.4
+A0290,Chlorination Building,spreadsheet,Dumoor Tech GmbH RS-4830 Unit FW 5.0
+A0291,Control Room,spreadsheet,WEXMOOR INSTR NZ-1892S FW V9.2 Rev B
+A0292,Clearwell,netmon,ZTR510 CORVANE SYS I/O FW 31.005
+A0293,Control Room,spreadsheet,pellimar instruments am-7861 panel fw v22.003
+A0294,Raw Water Pump Station,netmon,Sundermere Automation TT-6228 HMI V3.3.0
+A0295,Control Room,spreadsheet,TARNHOLLOW ELEC MXN-7731 Panel FW V2.3.3
+A0296,Chlorination Building,spreadsheet,nyh-3149 kestrelway systems
+A0297,Clearwell,netmon,QUILLMAXK AUTO CBN3752S Controller Ethernet FW: 5.1.0
+A0298,Raw Water Pump Station,netmon,Veridane Controls GmbH BNC 5513 Ethernet Panel FW V26.008
+A0299,Intake Works,netmon,sundermere automation gm-511 panel i/o fw: 4.0.4
+A0300,Reservoir 2,netmon,QUILLMARK AUTO QX-200 FW: 4.2.1
+A0301,Lift Station 7,netmon,cvn systems mrl4196a pn/dp
+A0302,Treatment Plant B,netmon,sundermere automation st-6187 controller cpu v1.3.2
+A0303,Filter Gallery,spreadsheet,XMD-102 Pellimar Ethernet FW 11.042
+A0304,Control Room,netmon,dunmoor tech hg-8018 i/o v4.7
+A0305,Reservoir 2,netmon,wexmoor instruments wn-6076 ethernet plc v5.8
+A0306,Control Room,spreadsheet,BB-6699 CVN Systems I/O v17.012
+A0307,Lift Station 7,netmon,CORVANE SYS TPZ 4123 Ethernet FW V24.019
+A0308,Booster Station 4,spreadsheet,Quillmark Auto Inc CBN-3752S Ethernet FW 5.0.0
+A0309,Remote Tank 11,netmon,Veridane Controls GmbH BNC 5513 FW: 26.052 REV A
+A0310,Control Room,netmon,Marrowgate Controls LUT-497 firmware 4.0
+A0311,Clearwell,spreadsheet,AEK792 MARROWGATE CTRL v4.13 Rev D
+A0312,Booster Station 4,netmon,Pellimar Instruments JN-2513A FW: 17.028
+A0313,Intake Works,netmon,Quillmark Auto Inc CBN-3752S I/O Controller V5.1.1
+A0314,Reservoir 2,netmon,OSTENVALE COMM SG-8396A Module
+A0315,Clearwell,netmon,Pellimar Instruments JN 2513A CPU 17.036
+A0316,Treatment Plant A,spreadsheet,Wexmoor Instruments JKN-1388E Module FW: 4.0
+A0317,Filter Gallery,spreadsheet,VERIDANE CTRL WP-6961A Controller FW 20.009
+A0318,Lift Station 7,spreadsheet,PELLIMAR INSTR AM 7861 Ethernet PLC V23.004 Rev B
+A0319,Lift Station 7,spreadsheet,Marrowgate Ctrls Inc RXW-1420 v4.4.3
+A0320,Chlorination Building,spreadsheet,Corvane Systems TPZ4123 V25.007
+A0321,Lift Station 7,spreadsheet,dunmoor tech hg6018 module plc v4.5
+A0322,Booster Station 4,spreadsheet,MARROWGATE CTRL LUT-477 Module V3.1
+A0323,Lift Station 7,netmon,Ostenvale Communications SG-1396A CPU PLC
+A0324,Booster Station 4,netmon,Pellimar JN-2513A PN/DP firmware 18.026
+A0325,Filter Gallery,netmon,QMK Automation UF8331 Unit
+A0326,Control Room,spreadsheet,MARROWGATE CTRL WH-3427 Panel
+A0327,Treatment Plant A,netmon,Dunmoor Technologies BNP3962A PLC V5.6
+A0328,Raw Water Pump Station,spreadsheet,marrowgate ctrls inc wh-3467 controller
+A0329,Treatment Plant A,spreadsheet,ZF7863 Brindlecross Ind. Inc PLC v19.019
+A0330,Treatment Plant B,netmon,WEXMOOR INSTR NZ-1892S FW V9.4
+A0331,Chlorination Building,spreadsheet,KESTRELWAY SYS AZ-5246 Unit FW: 6.11
+A0332,Lift Station 7,spreadsheet,DUNMOOR TECH BNP-3962A Unit firmware 5.14
+A0333,Treatment Plant A,spreadsheet,Brindlecross Ind. Inc RJ-2149 Panel V5.9.8
+A0334,Control Room,netmon,Dunmoor Tech GmbH BNP 3962A FW: 5.5
+A0335,Treatment Plant B,spreadsheet,dunmoor tech gmbh bnp3962a cpu unit v5.5
+A0336,Booster Station 4,netmon,Veridane Controls WP-6961A PN/DP firmware 18.043 Rev. B
+A0337,Remote Tank 11,spreadsheet,WEXMOOR INSTR JKN1388E Ethernet Unit firmware 4.0
+A0338,Raw Water Pump Station,netmon,tarnhollow elec. inc fcb-2307 v4.7.3
+A0339,Treatment Plant B,spreadsheet,Corvane Systems BB-6699 CPU I/O 16.034
+A0340,Reservoir 2,spreadsheet,PELLIMAR INSTR JN-4513A Controller FW V18.023 Rev C
+A0341,Intake Works,spreadsheet,CVN Systems TPZ-4123 FW 26.001
+A0342,Clearwell,netmon,st6187 sundermere automation fw: 2.0.2
+A0343,Reservoir 2,spreadsheet,Dunmoor Technologies CC658 2.6
+A0344,Raw Water Pump Station,spreadsheet,Ostenvle Communications ZB5521 Ethernet FW V2.2.1
+A0345,Control Room,netmon,rs4830 dunmoor tech gmbh hmi fw: 4.11
+A0346,Booster Station 4,spreadsheet,veridane controls gmbh wp-6961a ethernet fw: 18.055
+A0347,Treatment Plant A,spreadsheet,OSTENVALE COMM UT6502 CPU firmware 3.0.0
+A0348,Filter Gallery,netmon,Pellimar JN-2513A v17.048
+A0349,Chlorination Building,netmon,SUNDERMERE AUTO GM-511 HMI PLC 3.3.1
+A0350,Reservoir 2,spreadsheet,Veridane Controls GmbH JE-280 CPU Module FW: 15.033
+A0351,Lift Station 7,spreadsheet,dunmoor tech gmbh bnp3962a fw v5.8
+A0352,Remote Tank 11,spreadsheet,Veridane Controls GmbH WP6961A Module V18.055
+A0353,Treatment Plant B,netmon,gm-511 sundermere auto fw 4.0.0
+A0354,Treatment Plant A,netmon,Veridane Controls GmbH WP 6961A Module FW 18.043 Rev B
+A0355,Intake Works,spreadsheet,Ostenvale Comm Ltd SG-1396A Panel
+A0356,Filter Gallery,netmon,veridane ctrl je-280 v15.001 rev b
+A0357,Raw Water Pump Station,netmon,sundermere auto st-6187 v1.3.5
+A0358,Intake Works,netmon,Veridane Controls BNC-5513 v26.028
+A0359,Booster Station 4,spreadsheet,QUILLMARK AUTO NLN3360 CPU PLC FW V2.3.0
+A0360,Filter Gallery,spreadsheet,MARROWGATE CTRL FYY8425 Ethernet FW V7.0
+A0361,Filter Gallery,netmon,Dunmoor Technologies HG-6018 Panel FW V4.3
+A0362,Treatment Plant A,spreadsheet,Brindlecross Ind. Inc RTR-8464S FW: 21.052
+A0363,Filter Gallery,netmon,WEXMOOR INSTR NZ-1892S Module Panel v8.0 Rev A
+A0364,Booster Station 4,spreadsheet,PXLLIMAR INSTR RZ-6160
+A0365,Treatment Plant B,spreadsheet,Ostenvale Communications ZB-7521 FW V2.3.0
+A0366,Booster Station 4,spreadsheet,Ostenvale Comm Ltd FUN132 I/O PLC V2.1.2
+A0367,Treatment Plant A,spreadsheet,Tarnhollow Electric PLJ-3664 PN/DP firmware 3.0.1
+A0368,Intake Works,spreadsheet,Sundermere Automation TT-6228 v3.4.1 REV B
+A0369,Intake Works,spreadsheet,WEXMOOR INSTR WN-5076 PN/DP FW: 5.6
+A0370,Booster Station 4,spreadsheet,wexmoor instruments nz-1892s fw v8.1
+A0371,Raw Water Pump Station,netmon,MARROWGATE CTRL WH3467 Module PN/DP Rev C
+A0372,Chlorination Building,spreadsheet,corvane systems bb 6699 pn/dp fw 19.003
+A0373,Intake Works,netmon,Brindlecross Ind. Inc ZF-7863 Ethernet FW: 19.035
+A0374,Reservoir 2,netmon,MARROWGATE CTRL FYY-8425 5.0 Rev. B
+A0375,Clearwell,spreadsheet,CVN Systems MRL-4196A Controller REV D
+A0376,Intake Works,spreadsheet,ST 6187 SUNDERMERE AUTO FW V1.3.5
+A0377,Filter Gallery,spreadsheet,KESTRELWAY SYS LAF-925 PN/DP firmware 3.5 REV A
+A0378,Booster Station 4,spreadsheet,CVN Systems TPZ-4123 Panel v23.008
+A0379,Control Room,netmon,WEXMOOR INSTR NZ1892S 9.3
+A0380,Intake Works,netmon,Wexmoor Instruments JKN-1388E Ethernet PLC V2.0
+A0381,Booster Station 4,netmon,Quillmark Automation DY 3073 I/O FW: 4.9.5
+A0382,Remote Tank 11,netmon,Quillmark Automation DY 3073 V3.4.9 REV B
+A0383,Treatment Plant A,spreadsheet,Tarnhollow Elec. Inc KAM-28280 Panel FW: 5.5.5
+A0384,Lift Station 7,netmon,Quillmark Automation NLN 3360 v3.3.0 Rev C
+A0385,Treatment Plant A,spreadsheet,quillmark automation uf-8331 hmi
+A0386,Clearwell,spreadsheet,Wexmoor Instruments NZ-1892S Unit 9.3
+A0387,Clearwell,netmon,ZG-5819 Wexmoor Instruments V4.7.4
+A0388,Booster Station 4,spreadsheet,Kestrelway Sys Ltd NYH-3149 I/O HMI
+A0389,Booster Station 4,netmon,ostenvale comm zb-5531 hmi fw 2.2.1
+A0390,Raw Water Pump Station,netmon,ostenvale comm zb-5521 hmi fw v2.3.0
+A0391,Intake Works,netmon,DUNMOOR TECH BNP-3962A Ethernet firmware 5.6
+A0392,Chlorination Building,spreadsheet,kestrelway sys ehr5722 fw v7.5
+A0393,Remote Tank 11,spreadsheet,Marrowgate Ctrls Inc LUT 477 CPU V5.4
+A0394,Remote Tank 11,spreadsheet,Dunmoor Tech GmbH HG 6018 V4.0
+A0395,Lift Station 7,spreadsheet,sundermere auto tt 6228 i/o v3.0.1 rev b
+A0396,Lift Station 7,spreadsheet,Ostenvale Comm Ltd UT 6502 PLC FW: 4.0.0
+A0397,Control Room,netmon,ZF-7863 BRINDLECROSS IND Module Module 17.006
+A0398,Lift Station 7,netmon,Ostenvale Communications SG 1396A Ethernet PLC
+A0399,Filter Gallery,spreadsheet,MARROWGATE CTRL WH 3467 PN/DP
+A0400,Treatment Plant A,spreadsheet,wexmoor instruments wn-5076 module hmi v5.10
+A0401,Filter Gallery,netmon,TARNHOLLOW ELEC MXN-7781 FW: 4.0.1
+A0402,Control Room,spreadsheet,Ostenvale Comm Ltd SG-5396A
+A0403,Raw Water Pump Station,spreadsheet,QMK Automation CBN-3852S Unit FW V5.0.0 REV C
+A0404,Filter Gallery,netmon,RTR-8464S Bindlecross Ind. Inc PN/DP I/O FW: 21.043
+A0405,Lift Station 7,netmon,SUNDERERE AUTO TT6228 FW 3.3.0 REV D
+A0406,Treatment Plant B,netmon,SG1396A OSTENVALE COMM HMI Ethernet
+A0407,Treatment Plant B,netmon,Tarnhollow Electric PLJ-3664 PLC PN/DP FW: 2.1.2
+A0408,Booster Station 4,netmon,TARNHOLLOW ELEC PLJ3664 Unit HMI firmware 2.2.0
+A0409,Intake Works,netmon,WEXMOOR INSTR NZ-1893S Controller Unit 9.4
+A0410,Remote Tank 11,netmon,Pellimar Instruments JN-2513A FW V17.028
+A0411,Filter Gallery,netmon,TARNHOLLOW ELEC MXN 7781 2.3.3
+A0412,Filter Gallery,spreadsheet,DUNMOOR TECH RS4830 PLC FW 4.10
+A0413,Raw Water Pump Station,spreadsheet,Marrowgate Ctrls Inc LUT-477 HMI CPU V6.2
+A0414,Reservoir 2,netmon,ostenvale communications ut-6502 cpu fw v4.2.0
+A0415,Reservoir 2,spreadsheet,KESTRELWAY SYS EHR-5702 PLC HMI FW: 6.2
+A0416,Reservoir 2,netmon,wexmoor instruments nz1892s fw v9.4
+A0417,Treatment Plant A,netmon,SUNDERMERE AUTO GM511 PLC Panel V3.3.0
+A0418,Clearwell,netmon,sundermere automation st-6187 unit panel fw: 1.5.0 rev d
+A0419,Clearwell,spreadsheet,TARNHOLLOW ELEC MXN-7781 I/O PN/DP 2.3.1
+A0420,Intake Works,spreadsheet,SUNDERMERE AUTO GM5110 firmware 2.4.1
+A0421,Clearwell,netmon,pellimar instruments jn-2513a fw 17.028
+A0422,Reservoir 2,spreadsheet,kestrelway systems ehr 5722 hmi v8.0
+A0423,Control Room,spreadsheet,Corvane Systems MRL-4196A Unit
+A0424,Remote Tank 11,netmon,FT-2999 BRINDLECROSS IND Module 23.015
+A0425,Booster Station 4,spreadsheet,VERIDANE CTRL BNC5513 FW 26.008
+A0426,Treatment Plant A,spreadsheet,SUNDERMERE AUTO TT-6228 Module Ethernet FW: 3.4.1
+A0427,Remote Tank 11,spreadsheet,Tarnhollow Electric RA 9470 FW V3.2.2
+A0428,Control Room,netmon,CVN Systems MRL-4196A PLC
+A0429,Treatment Plant A,netmon,Corvane Systems MRL4196A Unit
+A0430,Lift Station 7,spreadsheet,Tarnhollow Elec. Inc MXN-7781 Unit FW: 4.0.2
+A0431,Intake Works,spreadsheet,Sundermere Automation LY-165 CPU v3.2.1
+A0432,Chlorination Building,spreadsheet,Kestrelway Systems EHR 5722 V6.2
+A0433,Treatment Plant A,spreadsheet,Ostenvale Comm Ltd UT6502 CPU firmware 4.2.0
+A0434,Remote Tank 11,netmon,VERIDANE CTRL WP-6961A CPU FW V18.055
+A0435,Lift Station 7,spreadsheet,sundermere auto gmbh gm-5110 ethernet v4.3.1
+A0436,Chlorination Building,spreadsheet,QMK Automation CBN-3752S FW 5.1.0
+A0437,Lift Station 7,spreadsheet,ZF 7863 Brindlecross Industrial FW V17.010
+A0438,Treatment Plant A,spreadsheet,WEXMOOR INSTR JKN1388E CPU FW: 2.0 Rev C
+A0439,Chlorination Building,netmon,Wexmoxr Instr. Ltd NZ-1492S PN/DP v8.0
+A0440,Booster Station 4,spreadsheet,AM 7861 Pellimar Instruments Ethernet I/O FW: 21.007
+A0441,Booster Station 4,netmon,TT-6228 Sundermere Automation PN/DP Controller V3.3.0
+A0442,Reservoir 2,spreadsheet,Veridane Controls GmbH JE-210 Unit firmware 14.049
+A0443,Clearwell,spreadsheet,DUNMOOR TECH HG-6018 V4.3
+A0444,Treatment Plant B,netmon,Veridane Controls GmbH WP6961A FW 18.040
+A0445,Clearwell,spreadsheet,DUNMOOR TECH RS-4830 5.3
+A0446,Remote Tank 11,netmon,cvn systems tpz-4123 cpu fw 24.019
+A0447,Reservoir 2,spreadsheet,Tarnhollow Elec. Inc MXN-7781 Ethernet Module FW: 2.3.5
+A0448,Treatment Plant B,netmon,dunmoor tech bnp3962a ethernet controller fw: 5.10
+A0449,Raw Water Pump Station,netmon,Dunmoor Technologies HG6018 Module firmware 3.6
+A0450,Remote Tank 11,netmon,Kestrelway Sys Ltd EHR-5722 Panel PN/DP FW V9.0
+A0451,Raw Water Pump Station,netmon,Brindlecross Ind. Inc RTR 8464S v20.005
+A0452,Intake Works,spreadsheet,Tarnhollow Elec. Inc PLJ-3664 PLC 3.0.3
+A0453,Clearwell,netmon,QMK Automation CBN3752S v5.1.0
+A0454,Treatment Plant A,spreadsheet,Wexmoor Instruments WN-5076 Unit 5.11
+A0455,Filter Gallery,spreadsheet,FYY-8425 MARROWGATE CTRL CPU FW: 6.0
+A0456,Raw Water Pump Station,spreadsheet,wexmoor instr. ltd jkn-1388e plc fw: 2.4 rev. d
+A0457,Treatment Plant A,spreadsheet,Veridane Controls GmbH BNC-5513 HMI v25.035
+A0458,Chlorination Building,spreadsheet,MARROWGATE CTRL FYY8425 Module FW V3.4
+A0459,Remote Tank 11,netmon,BB 6699 CORVANE SYS PLC V17.002 Rev. C
+A0460,Raw Water Pump Station,netmon,Marrowgate Ctrls Inc FYY8425 7.0 REV C
+A0461,Raw Water Pump Station,netmon,Corvane Systems BB 6699 FW 19.003
+A0462,Chlorination Building,netmon,Ostenvale Communications UT-6502 Panel FW: 4.0.0
+A0463,Treatment Plant A,netmon,Kestrelway Systems AZ-5246 Panel FW: 6.4
+A0464,Treatment Plant B,spreadsheet,Sundermere Auto GmbH XR 7154 FW V2.3.2
+A0465,Clearwell,netmon,Ostenvale Communications UT-6502 4.2.0
+A0466,Raw Water Pump Station,spreadsheet,Ostenvale Comm Ltd ZB5521 CPU Panel 1.0.3
+A0467,Reservoir 2,spreadsheet,BRINDLECROSS IND FT-2999 FW: 23.016
+A0468,Booster Station 4,netmon,Veridane Controls BNC-5513 V26.019 Rev. A
+A0469,Chlorination Building,netmon,KESTRELWY SYS EHR5722 CPU HMI FW V7.4
+A0470,Clearwell,spreadsheet,Sundermere Auto GmbH ST-6187 v2.0.0
+A0471,Clearwell,spreadsheet,MXN7781 Tarnhollow Elec. Inc HMI I/O FW: 4.0.2
+A0472,Treatment Plant B,netmon,Dunmoor Technologies RS 4830 HMI FW 5.6
+A0473,Reservoir 2,spreadsheet,Ostenvale Comm Ltd UT6502 HMI Panel firmware 3.0.0
+A0474,Treatment Plant B,netmon,Veridne Controls BNC-5513 26.008
+A0475,Lift Station 7,spreadsheet,WEXMOOR INSTR JKN-1388E CPU FW V4.0
+A0476,Intake Works,netmon,Dunmoor Tech GmbH RS 4830 Panel 4.6
+A0477,Clearwell,spreadsheet,KAM 28280 TARNHOLLOW ELEC I/O FW V2.8.2
+A0478,Treatment Plant A,spreadsheet,KESTRELWAY SYS AHL-1429 Unit firmware 3.8.4
+A0479,Lift Station 7,netmon,Quillmark Automation UF 8331 Rev B
+A0480,Treatment Plant A,netmon,Wexmoor Instruments NZ1892S PLC firmware 9.2
+A0481,Control Room,netmon,WEXMOOR INSTR WN-5076 5.10
+A0482,Reservoir 2,spreadsheet,Ostenvale Comm Ltd FUN-1320 PLC FW 1.3.0 Rev C
+A0483,Raw Water Pump Station,netmon,Kestrelway Sys Ltd EHR-5722 PN/DP v6.2
+A0484,Raw Water Pump Station,netmon,quillmark auto nln-3360 fw: 2.3.1 rev d
+A0485,Intake Works,spreadsheet,BRINDLECROSS IND FT-2999 HMI 24.001
+A0486,Control Room,spreadsheet,QMK Automation UF8331 Controller REV B
+A0487,Reservoir 2,netmon,veridane controls bnc5513 v26.007
+A0488,Filter Gallery,netmon,qmk automation nln-3360 controller firmware 3.3.0
+A0489,Raw Water Pump Station,spreadsheet,Dunmoor Technologies BNP3962A Module V5.9
+A0490,Reservoir 2,netmon,PELLIMAR INSTR TL 3495 Module FW: 5.3.5
+A0491,Remote Tank 11,netmon,Veridane Controls GmbH JE 280 FW V15.002
+A0492,Treatment Plant B,netmon,kestrelway systems laf925 panel fw: 3.11
+A0493,Clearwell,spreadsheet,DUNMOOR TECH RS-4830 PLC v5.0
+A0494,Reservoir 2,netmon,PELLIMAR INSTR RZ6160
+A0495,Treatment Plant B,netmon,SUNDERMERE AUTO GM-518 I/O firmware 4.0.4
+A0496,Treatment Plant A,spreadsheet,Corvane Systems TPZ4123 Controller 23.016
+A0497,Filter Gallery,spreadsheet,Veridane Controls BNC5513 Unit 26.007
+A0498,Treatment Plant B,spreadsheet,AM-7861 Pellimar Instruments Controller v23.004
+A0499,Reservoir 2,netmon,Sundermere Automation LY 165 FW: 3.0.4
+A0500,Intake Works,spreadsheet,Tarnhollow Electric KAM-2828 HMI Panel firmware 6.0.0
+A0501,Booster Station 4,spreadsheet,DXNMOOR TECH CC658 2.4
+A0502,Filter Gallery,spreadsheet,OSTENVALE COMM UT-6502 CPU v4.2.0
+A0503,Clearwell,spreadsheet,ostenvale comm ltd ue 7834 panel firmware 2.6.9
+A0504,Filter Gallery,spreadsheet,Sundermere Auto GmbH ST-6187 HMI FW: 2.0.0
+A0505,Intake Works,netmon,DUNMOOR TECH BNP3962A Panel FW: 5.13
+A0506,Clearwell,spreadsheet,KWY Systems AZ5246 Controller FW: 6.2 Rev. A
+A0507,Booster Station 4,netmon,TL-3495 PELLIMAR INSTR 5.1.3
+A0508,Remote Tank 11,netmon,RTR-8864S Brindlecross Industrial I/O PN/DP firmware 18.035
+A0509,Filter Gallery,netmon,tarnhxllow elec plj-3664 3.0.2
+A0510,Intake Works,netmon,Ostenvale Comm Ltd SG-1396A
+A0511,Chlorination Building,spreadsheet,SUNDERMERE AUTO XR-7154 CPU Module FW V4.6.0
+A0512,Clearwell,netmon,OSTENVALE COMM ZB5521 Panel I/O FW: 1.0.0
+A0513,Intake Works,netmon,Dunmoor Technologies BNP 3962A FW V5.5
+A0514,Lift Station 7,spreadsheet,QUILLMARK AUTO UF 8331 Unit REV C
+A0515,Intake Works,netmon,dunmoor tech gmbh pg6564 ethernet v5.9.1
+A0516,Booster Station 4,netmon,wp-6961a veridane ctrl cpu fw 19.024
+A0517,Reservoir 2,spreadsheet,TARNHOLLOW ELEC RA9470 Ethernet FW: 3.1.0
+A0518,Booster Station 4,netmon,Ostenvale Communications UT-6502 PN/DP firmware 2.0.4
+A0519,Filter Gallery,netmon,Veridane Controls GmbH UG-4690 Unit Module v27.048
+A0520,Treatment Plant B,netmon,QUILLMARK AUTO NLN-3360 2.3.0
+A0521,Raw Water Pump Station,spreadsheet,Tarnhollow Elec. Inc KAM2828 PN/DP FW V6.1.0
+A0522,Treatment Plant B,spreadsheet,Marrowgate Ctrls Inc WH3467 Rev. D
+A0523,Remote Tank 11,spreadsheet,PLJ3664 Tarnhollow Electric PN/DP v2.4.0 Rev C
+A0524,Control Room,netmon,Marrowgate Ctrls Inc WH3467 Ethernet
+A0525,Treatment Plant B,spreadsheet,SUNDERMERE AUTO GM-511 HMI Ethernet FW 4.0.5
+A0526,Control Room,netmon,Corvane Systems TPZ 4123 Panel V26.001 Rev B
+A0527,Reservoir 2,netmon,WEXMOOR INSTR YL8490 I/O Controller FW 4.3
+A0528,Raw Water Pump Station,netmon,dunmoor technologies pg-6564 plc firmware 3.6.6 rev. c
+A0529,Control Room,spreadsheet,Pellimar JN2513A Unit FW 17.028
+A0530,Chlorination Building,spreadsheet,MARROWGATE CTRL WH-3467 CPU
+A0531,Clearwell,netmon,Pellimar Instruments RZ-6160 HMI
+A0532,Treatment Plant B,spreadsheet,QMK Automation NLN-33600 FW: 3.1.0
+A0533,Chlorination Building,netmon,QUILLMARK AUTO UF8331 PLC CPU
+A0534,Control Room,spreadsheet,marrowgate ctrl lut 477 controller fw v3.1
+A0535,Treatment Plant B,spreadsheet,Wexmoor Instruments WN-5076 Ethernet FW: 5.11
+A0536,Filter Gallery,spreadsheet,ZB 5521 Ostenvale Comm Ltd CPU firmware 2.2.0
+A0537,Intake Works,spreadsheet,VERIDANE CTRL JE-240 PLC V14.055
+A0538,Filter Gallery,netmon,Kestrelway Systems AZ-5216 Unit PLC firmware 6.6
+A0539,Booster Station 4,netmon,pellimar instr jn-2513a fw 17.033
+A0540,Booster Station 4,spreadsheet,DUNMOOR TECH RS-4830 PLC PLC FW: 5.3
+A0541,Treatment Plant B,netmon,Corvane Systems BB-6693 Ethernet Unit v17.012
+A0542,Booster Station 4,netmon,ostenvale comm ue-7834 i/o firmware 2.4.8
+A0543,Clearwell,netmon,Veridane Controls GmbH JE-280 PLC FW 15.017 REV A
+A0544,Clearwell,netmon,Veridane Controls GmbH WP-6971A PN/DP firmware 18.055
+A0545,Raw Water Pump Station,spreadsheet,CORVANE SYS TPZ 4123 Unit FW 25.006
+A0546,Remote Tank 11,netmon,Wexmoor Instruments NZ 1892S I/O FW: 9.2 Rev. C
+A0547,Treatment Plant B,netmon,Pellimar RZ-6160
+A0548,Treatment Plant B,netmon,Pellimar Instruments RZ-6160 Module Rev. C
+A0549,Treatment Plant B,spreadsheet,SUNERMERE AUTO GM-511 FW: 3.2.1
+A0550,Filter Gallery,spreadsheet,Wexmoor Instr. Ltd ZG5819 I/O FW: 4.7.4 Rev. D
+A0551,Booster Station 4,spreadsheet,CORVANE SYS MRL 4196A
+A0552,Lift Station 7,spreadsheet,Wexmoor Instr. Ltd NZ-1892S FW: 8.0
+A0553,Treatment Plant A,netmon,Pellimar Instruments AM7861 FW 22.020
+A0554,Treatment Plant B,netmon,QMK Automation NLN 3360 Ethernet 2.2.0
+A0555,Treatment Plant B,spreadsheet,JE-280 Veridane Controls FW 15.017
+A0556,Chlorination Building,spreadsheet,PELLIMAR INSTR AM-7862 v21.039
+A0557,Treatment Plant A,netmon,TL-3495 Pellimar Unit 3.5.3
+A0558,Lift Station 7,netmon,OSTENVALE COMM SG1396A Controller PN/DP
+A0559,Reservoir 2,spreadsheet,quillmark auto cbn-3752s pn/dp fw v5.1.0 rev. a
+A0560,Clearwell,netmon,SUNDERMERE AUTO LY-1650 Module FW 3.1.1
+A0561,Remote Tank 11,spreadsheet,Pellimar Instruments AM-7861 Ethernet FW 23.004 Rev B
+A0562,Booster Station 4,spreadsheet,wh-3467 marrowgate ctrl
+A0563,Raw Water Pump Station,netmon,Sundermere Auto GmbH GM 511 firmware 4.0.3
+A0564,Chlorination Building,netmon,Quillmark Automation CBN3752S V5.0.0
+A0565,Remote Tank 11,spreadsheet,Pellimar Instruments AM7861 FW: 22.002
+A0566,Chlorination Building,spreadsheet,QMK Automation NLN-3360 FW V3.3.0
+A0567,Filter Gallery,spreadsheet,dunmoor tech gmbh hg 6018 v3.4
+A0568,Control Room,netmon,veridane controls wp 6961a plc firmware 20.009
+A0569,Treatment Plant A,spreadsheet,corvane systems taf 984 i/o firmware 2.8.9
+A0570,Remote Tank 11,spreadsheet,Quillmark Automation UF 8331 PLC
+A0571,Intake Works,spreadsheet,Ostenvale Comm Ltd UT-6502 Unit V4.0.2
+A0572,Treatment Plant B,spreadsheet,PELLIMAR INSTR RZ-6160 Module
+A0573,Filter Gallery,spreadsheet,Vexidane Controls PYG 9475 Panel PLC firmware 3.3.0
+A0574,Reservoir 2,spreadsheet,OSTENVALE COMM ZB-5521 FW V1.0.3 REV C
+A0575,Clearwell,netmon,PELLIMAR INSTR XMD-1020 PLC Panel v12.001
+A0576,Lift Station 7,netmon,pellimar instr jn-2513a v17.036
+A0577,Treatment Plant A,netmon,PELLIMAR INSTR JN 2513A HMI FW: 17.047
+A0578,Lift Station 7,netmon,Pellimar Instruments RZ6160 Unit CPU
+A0579,Filter Gallery,netmon,zf7863 brindlecross industrial unit ethernet firmware 17.005
+A0580,Treatment Plant B,netmon,SUNDERMERE AUTO ST-6187 FW: 2.0.3
+A0581,Chlorination Building,spreadsheet,ostenxale comm zb5521 module fw v2.2.0 rev. a
+A0582,Lift Station 7,netmon,Kestrelway Sys Ltd EHR 5722 PLC FW V7.1
+A0583,Treatment Plant A,spreadsheet,DUNMOOR TECH HG-6019 I/O FW V4.7
+A0584,Treatment Plant A,netmon,Dunmoor Tech GmbH BNP-3962A Ethernet v5.11 Rev. C
+A0585,Treatment Plant A,netmon,Brindlecross Ind. Inc RTR 8464S v21.051
+A0586,Filter Gallery,spreadsheet,SUNDERMERE AUTO GM-511 CPU FW 4.0.1
+A0587,Lift Station 7,netmon,CVN Systems MRL-4196A CPU I/O Rev C
+A0588,Treatment Plant A,netmon,Veridane Controls PYG-9475 Ethernet v4.0.4
+A0589,Remote Tank 11,spreadsheet,BRINDLECROSS IND RTR-8464S Module FW V19.012
+A0590,Chlorination Building,netmon,Corvane Systems BB-6699 firmware 20.021
+A0591,Clearwell,netmon,Tarnhxllow Electric PLJ-3664 PLC 3.0.4 Rev B
+A0592,Treatment Plant A,netmon,SUNDERMERE AUTO GM5110 HMI 4.9.2
+A0593,Booster Station 4,spreadsheet,WEXMOOR INSTR NZ1892S CPU Controller v9.4 Rev. A
+A0594,Filter Gallery,netmon,kestrelway sys ltd nyh-3149 ethernet cpu
+A0595,Treatment Plant B,spreadsheet,Dunmoor Tech GmbH RS-4830 firmware 5.8
+A0596,Remote Tank 11,netmon,EHR-5722 KESTRELWAY SYS Unit firmware 10.0
+A0597,Intake Works,netmon,brindlecross industrial ft-2999 unit i/o fw 23.015
+A0598,Reservoir 2,spreadsheet,NLN 33600 QMK Automation 5.5.3
+A0599,Treatment Plant A,spreadsheet,VERIDANE CTRL UG-4690 Module v27.075
+A0600,Treatment Plant A,netmon,Brindlecross Ind. Inc ACW-558 FW V28.028
+A0601,Treatment Plant B,spreadsheet,Pellimar Instruments RZ-6160 Unit
+A0602,Clearwell,spreadsheet,PELLIMAR INSTR RZ-6160 Module
+A0603,Booster Station 4,netmon,TARNHOLLOW ELEC KAM2828 I/O FW: 5.0.2 Rev A
+A0604,Raw Water Pump Station,netmon,Quillmark Automation NLN33600 Module V4.4.5
+A0605,Chlorination Building,netmon,WEXMOOR INSTR NZ-1892S FW: 9.3
+A0606,Reservoir 2,netmon,MARROWGATE CTRL FYY8425 Controller FW 6.0 Rev A
+A0607,Treatment Plant A,spreadsheet,PELLIMAR INSTR RZ 6160 CPU PN/DP
+A0608,Chlorination Building,spreadsheet,wexmoor instr. ltd nz-1892s module 9.0
+A0609,Lift Station 7,spreadsheet,Dunmoor Tech GmbH RS-2830 HMI v4.10
+A0610,Raw Water Pump Station,spreadsheet,TT 6228 Sundermere Automation CPU 3.3.0
+A0611,Intake Works,spreadsheet,tarnhollow elec. inc mxn 7781 unit v2.3.2
+A0612,Remote Tank 11,spreadsheet,covane systems bb6699 controller v17.002 rev d
+A0613,Intake Works,spreadsheet,Quillmark Auto Inc UF8331 Module PN/DP
+A0614,Intake Works,netmon,Pellimar XMD102 PLC 11.042
+A0615,Treatment Plant A,spreadsheet,Sundermere Auto GmbH GM-511 Controller PN/DP firmware 4.1.2
+A0616,Chlorination Building,spreadsheet,PLJ3664 Tarnhollow Elec. Inc CPU FW: 2.4.0
+A0617,Intake Works,netmon,JKN1388E Wexmoor Instruments HMI Panel FW: 3.6
+A0618,Lift Station 7,spreadsheet,ostenvale comm ltd zb 5521 plc firmware 1.0.4
+A0619,Raw Water Pump Station,netmon,pellimar tl 3495 unit controller 3.9.8
+A0620,Reservoir 2,netmon,UT 6502 Ostenvale Comm Ltd PN/DP PN/DP FW: 4.0.1
+A0621,Control Room,spreadsheet,marrowgate controls lut 477 firmware 4.0
+A0622,Clearwell,netmon,Veridane Controls GmbH JE-280 v15.034
+A0623,Chlorination Building,spreadsheet,Marrowgate Controls RXW-1420 v4.9.5
+A0624,Filter Gallery,spreadsheet,Kestrelway Sys Ltd NYH-4149 Rev C
+A0625,Treatment Plant A,netmon,Tarnhollow Electric MXN7781 Unit 2.3.0 REV A
+A0626,Clearwell,spreadsheet,Veridane Controls GmbH JE-280 Ethernet Ethernet FW: 14.055
+A0627,Intake Works,netmon,CVN Systems MRL-4196A HMI Controller
+A0628,Treatment Plant B,spreadsheet,brindlecross ind. inc ft-2999 fw: 23.033
+A0629,Reservoir 2,spreadsheet,CORVANE SYS TPZ 4123 CPU 25.022
+A0630,Remote Tank 11,spreadsheet,Brindlecross Industrial FT2999 CPU FW 25.001
+A0631,Intake Works,netmon,DUNMOOR TECH HG-6018 v4.5
+A0632,Reservoir 2,netmon,am-4861 pellimar instr i/o fw: 23.004
+A0633,Booster Station 4,spreadsheet,CVN Systems TPZ-4123 I/O v23.008
+A0634,Booster Station 4,netmon,wexmoor instr. ltd nz 1892s pn/dp v6.3
+A0635,Booster Station 4,netmon,SUNDERMERE AUTO ST 6187 Module Panel FW: 3.0.0
+A0636,Chlorination Building,spreadsheet,VERIDANE CTRL WP 6961A HMI FW: 19.025 Rev. A
+A0637,Treatment Plant B,spreadsheet,SUNDEMERE AUTO GM511 Module CPU FW 3.3.0
+A0638,Clearwell,spreadsheet,Ostenvale Communications SG 1396A
+A0639,Lift Station 7,netmon,Quillmark Automation UF8331
+A0640,Treatment Plant B,netmon,SUNDERMERE AUTO ST6187 CPU FW 1.3.6
+A0641,Chlorination Building,spreadsheet,Sundermere Auto GmbH TT-6228 PLC firmware 3.0.0
+A0642,Filter Gallery,netmon,plj3664 tarnhollow elec v2.1.2
+A0643,Treatment Plant B,spreadsheet,Ostenvale Comm Ltd FUN 132 CPU FW: 1.4.3
+A0644,Lift Station 7,spreadsheet,KAM-28280 Tarnhollow Elec. Inc CPU FW: 3.7.2
+A0645,Treatment Plant B,spreadsheet,dunmoor tech cc-6580 2.5
+A0646,Intake Works,netmon,DUNMOOR TECH HG 6018 I/O Controller FW V3.8
+A0647,Booster Station 4,spreadsheet,quillmark auto inc qx2000 fw 4.1.3
+A0648,Clearwell,spreadsheet,Quillmark Auto Inc DY 3073 Unit 3.0.0
+A0649,Intake Works,spreadsheet,Marrowgate Controls WH3467 Panel
+A0650,Treatment Plant B,netmon,Tarnhollow Electric MXN-7781 FW: 2.3.3
+A0651,Treatment Plant B,spreadsheet,Ostenvale Comm Ltd ZB-5521 PN/DP Ethernet FW V2.0.0
+A0652,Remote Tank 11,spreadsheet,pellimar jn-2513a panel v18.042
+A0653,Treatment Plant B,netmon,Wexmoor Instr. Ltd JKN-1788E Module 2.0 Rev D
+A0654,Treatment Plant A,netmon,SUNDERMERE AUTO TT 6228 Module V3.1.0
+A0655,Lift Station 7,spreadsheet,SUNDERMERE AUTO ST-6187 Ethernet FW: 1.3.4
+A0656,Treatment Plant B,netmon,pellimar rz 6160 hmi module
+A0657,Raw Water Pump Station,spreadsheet,brindlxcross ind rtr-8464s plc plc 19.013
+A0658,Booster Station 4,spreadsheet,TARNHOLLOW ELEC PLJ-3664 PN/DP v2.4.0
+A0659,Control Room,spreadsheet,NYH 3149 KWY Systems Controller
+A0660,Reservoir 2,spreadsheet,MARROWGATE CTRL FYY8425 FW V3.6
+A0661,Control Room,netmon,brindlecross ind. inc rtr-8464s v21.023
+A0662,Remote Tank 11,netmon,CVN Systems ZTR-5100 Panel v31.004
+A0663,Filter Gallery,netmon,brindlecross industrial ft-2999 ethernet v23.033
+A0664,Booster Station 4,netmon,Kestrelway Systems NYH3149 PLC
+A0665,Raw Water Pump Station,netmon,ostenvale comm ltd zb-5521 i/o firmware 1.0.0
+A0666,Control Room,spreadsheet,ostenvale communications ut-65020 fw 3.7.4
+A0667,Booster Station 4,spreadsheet,rxw1420 marrowgate ctrls inc firmware 4.9.2
+A0668,Lift Station 7,netmon,Pellimar JN2513A V18.008
+A0669,Booster Station 4,netmon,Pellimar Instruments JN-2513A I/O FW: 18.008
+A0670,Lift Station 7,spreadsheet,FT 2999 BRINDLECROSS IND I/O 24.022
+A0671,Treatment Plant B,spreadsheet,kestrelway sys ltd nyh-3149 rev c
+A0672,Treatment Plant B,spreadsheet,BB-6699 CVN Systems 19.004
+A0673,Booster Station 4,netmon,Wexmoor Instruments NZ1892S Ethernet v7.0
+A0674,Intake Works,spreadsheet,sundermere automation ly1650 fw: 3.1.1
+A0675,Chlorination Building,spreadsheet,corvane sys mrl-4196a ethernet panel
+A0676,Filter Gallery,spreadsheet,Quillmrk Automation CBN3752S Controller FW V5.1.0
+A0677,Intake Works,netmon,Dunmoor Technologies HG 6018 Unit 4.5
+A0678,Reservoir 2,netmon,ostenvale comm sg1396a controller ethernet
+A0679,Treatment Plant B,netmon,Brindlecross Industrial ZF-7863 Ethernet FW 19.008
+A0680,Intake Works,spreadsheet,pellimar instruments am-7861 v21.039
+A0681,Intake Works,netmon,Dunmoor Technologies RS4830 Ethernet FW 5.6
+A0682,Treatment Plant B,spreadsheet,WXXMOOR INSTR NZ1892S I/O FW 8.4
+A0683,Treatment Plant B,spreadsheet,Sundermere Automation TT6228 FW V3.2.2
+A0684,Lift Station 7,spreadsheet,Wexmoor Instr. Ltd NZ-1892S FW: 7.0
+A0685,Control Room,spreadsheet,Marrowgate Ctrls Inc WH 3467 I/O
+A0686,Lift Station 7,netmon,Brindlecross Ind. Inc ZF-7863 Ethernet firmware 17.005
+A0687,Treatment Plant B,netmon,Wexmor Instruments ZG 5819 PLC V3.0.7
+A0688,Raw Water Pump Station,spreadsheet,Mrrowgate Ctrls Inc FYY 8425 FW 5.0
+A0689,Intake Works,netmon,dunmoor technologies bnp3962a fw 5.13
+A0690,Treatment Plant B,netmon,wexmoor instr. ltd jkn-1188e 3.7
+A0691,Clearwell,spreadsheet,QMK Automation NLN-3360 Ethernet Panel FW 2.2.0
+A0692,Booster Station 4,netmon,QMK Automation NLN-3390 3.2.0
+A0693,Booster Station 4,netmon,KESTRELWAY SYS AZ5246 Controller FW: 6.4
+A0694,Reservoir 2,netmon,Pellimar AM 7861 PLC v22.019 Rev. C
+A0695,Control Room,spreadsheet,dunmoor tech gmbh bnp3962a panel 6.2
+A0696,Intake Works,netmon,Dunmoor Technologies BNP 3962A CPU CPU 5.10
+A0697,Remote Tank 11,netmon,brindlecross ind ft-2999 module hmi fw 23.015
+A0698,Filter Gallery,spreadsheet,Pellimar JN-2513A Controller Controller firmware 17.028 Rev. D
+A0699,Filter Gallery,spreadsheet,pellimar am-7861 cpu plc v20.023
+A0700,Treatment Plant A,spreadsheet,Ostenvale Comm Ltd SG1396A
+A0701,Intake Works,spreadsheet,Quillmark Automation UF8331 Unit
+A0702,Remote Tank 11,spreadsheet,CORVANE SYS TAF-984 I/O FW: 3.7.3
+A0703,Booster Station 4,spreadsheet,SUNDERMERE AUTO GM 5110 FW 5.6.5
+A0704,Booster Station 4,netmon,TARNHOLLOW ELEC KAM 2828 PN/DP firmware 2.0.0
+A0705,Remote Tank 11,spreadsheet,Dunmoor Tech GmbH HG6018 Module FW V4.3
+A0706,Lift Station 7,netmon,Corvne Systems MRL-4196A Module
+A0707,Chlorination Building,netmon,KESTRELWAY SYS AZ5246 Ethernet Controller 6.8
+A0708,Intake Works,spreadsheet,veridane controls wp6961a 19.008
+A0709,Booster Station 4,spreadsheet,Brindlecross Ind. Inc ZF-7863 Unit FW 19.008
+A0710,Raw Water Pump Station,netmon,QMK Automation NLN 3360 Ethernet 3.2.1
+A0711,Control Room,spreadsheet,tarnhollow elec. inc plj 3664 firmware 2.1.2
+A0712,Intake Works,spreadsheet,ZF7863 Brindlecross Ind. Inc Ethernet FW: 19.035 Rev. C
+A0713,Raw Water Pump Station,spreadsheet,laf-9250 kestrelway sys ltd hmi 3.14
+A0714,Remote Tank 11,netmon,PELLIMAR INSTR RZ-6100
+A0715,Control Room,spreadsheet,bnp-3962a dunmoor tech gmbh controller fw 5.6 rev a
+A0716,Control Room,spreadsheet,Tarnhollow Elec. Inc KAM-28280 Panel 5.4.5
+A0717,Chlorination Building,netmon,tarnxollow elec. inc kam 2828 pn/dp v5.0.2
+A0718,Control Room,netmon,Sundermere Auto GmbH ST6187 Controller FW: 1.3.4
+A0719,Remote Tank 11,spreadsheet,MARROXGATE CTRL WH-3467
+A0720,Chlorination Building,netmon,Pellimar Instruments JN2513A Controller FW: 17.047
+A0721,Lift Station 7,spreadsheet,Brindlecross Ind. Inc RTR-8464S 19.012
+A0722,Control Room,spreadsheet,Pellimar RZ6160 HMI
+A0723,Reservoir 2,netmon,Tarnhollow Elec. Inc KAM-2828 Panel FW 6.0.0
+A0724,Treatment Plant B,netmon,Marrowgate Ctrls Inc FYY8425 PLC FW: 6.0
+A0725,Filter Gallery,netmon,Brindlecross Industrial ZF 7863 FW: 19.008
+A0726,Treatment Plant A,spreadsheet,brindlecross industrial rtr-8464s v21.043
+A0727,Reservoir 2,netmon,Wexmoor Instruments JKN-1388E Panel PLC firmware 3.12
+A0728,Clearwell,spreadsheet,Qillmark Automation NLN33600 Ethernet Unit FW 5.0.1
+A0729,Booster Station 4,spreadsheet,Corvane Systems TAF-984 PLC FW: 4.4.2
+A0730,Reservoir 2,spreadsheet,WN5076 Wexmoor Instr. Ltd PLC Unit FW V5.6
+A0731,Chlorination Building,spreadsheet,tt-6228 sundermere auto plc i/o fw 3.3.0
+A0732,Raw Water Pump Station,spreadsheet,Ostenvale Comm Ltd ZB-5621 Module FW V1.0.0
+A0733,Remote Tank 11,netmon,MARROWGATE CTRL AEK 7920 Unit V4.4
+A0734,Raw Water Pump Station,netmon,KESTRELWAY SYS EHR5722 PLC 7.2
+A0735,Control Room,spreadsheet,BRINDLECROSS IND RTR8464S FW: 19.012
+A0736,Clearwell,netmon,wexmoor instr. ltd wn 5076 fw: 5.1
+A0737,Lift Station 7,netmon,pellimar instr jn-2513a unit v18.042
+A0738,Lift Station 7,netmon,qmk automation nln3360 panel fw v3.2.0 rev. c
+A0739,Raw Water Pump Station,netmon,marrowgate ctrls inc aek-7920 i/o plc fw 4.14
+A0740,Treatment Plant A,netmon,MARROWGATE CTRL FYY8425 Controller firmware 6.0
+A0741,Treatment Plant A,spreadsheet,Wexmoor Instruments JKN1388E v3.1
+A0742,Filter Gallery,netmon,Pellimar JN-2513A I/O FW 17.033
+A0743,Intake Works,netmon,ostenvale comm ut6502 ethernet panel firmware 4.1.0
+A0744,Raw Water Pump Station,netmon,wexmoor instruments wn 5076 plc firmware 5.14
+A0745,Lift Station 7,spreadsheet,Wexmoor Instruments NZ1892S HMI PN/DP v8.1
+A0746,Reservoir 2,spreadsheet,quillmark auto inc cbn-3752s i/o fw: 5.1.0
+A0747,Treatment Plant A,netmon,PLJ 3664 Tarnhollow Electric V2.4.0
+A0748,Raw Water Pump Station,netmon,Brindlecross Ind. Inc ZF7863 I/O firmware 19.008
+A0749,Booster Station 4,spreadsheet,VERIDANE CTRL UG 469 FW: 27.048
+A0750,Clearwell,spreadsheet,CVN Systems TPZ4123 CPU Controller 25.006
+A0751,Chlorination Building,netmon,KWY Systems EHR5722 Ethernet CPU FW: 7.4
+A0752,Lift Station 7,spreadsheet,CVN Systems BB6699 Ethernet firmware 17.002
+A0753,Control Room,netmon,Kestrelway Sys Ltd EHR 5722 firmware 7.1
+A0754,Clearwell,spreadsheet,WEXMOOR INSTR JKN-1388E HMI firmware 2.4
+A0755,Booster Station 4,netmon,SUNDEMERE AUTO TT-6428 Controller FW V3.0.0
+A0756,Treatment Plant B,netmon,Sundermere Automation TT-6228 FW 3.2.2
+A0757,Lift Station 7,netmon,Tarnhollow Elec. Inc KAM-2828 I/O FW 1.1.1
+A0758,Clearwell,spreadsheet,TARNHOLLOW ELEC PLJ 3664 Panel firmware 3.0.1 REV D
+A0759,Clearwell,spreadsheet,QMK Automation NLN 3360 Panel I/O FW V3.1.0
+A0760,Lift Station 7,spreadsheet,veridane controls wp-6961a plc pn/dp fw v18.040
+A0761,Treatment Plant B,spreadsheet,veridane controls gmbh wp6961a panel ethernet v18.043 rev a
+A0762,Raw Water Pump Station,netmon,tarnhollow elec. inc mxn7781 2.2.0 rev a
+A0763,Treatment Plant B,spreadsheet,Marrowgate Ctrls Inc RXW-1420 PN/DP Panel FW 5.2.9
+A0764,Control Room,spreadsheet,Kestrelway Systems AHL1429 I/O V4.7.6 REV C
+A0765,Booster Station 4,spreadsheet,VERIDANE CTRL JE-280 CPU FW 14.055
+A0766,Treatment Plant A,netmon,Wexmoor Instr. Ltd WN-5076 Panel FW 5.14
+A0767,Reservoir 2,netmon,Marrowgate Controls WH-3467 Ethernet PLC
+A0768,Reservoir 2,netmon,Brindlecross Ind. Inc ZF 7863 Controller FW 17.005
+A0769,Treatment Plant A,spreadsheet,Veridane Controls GmbH BNC5513 v26.034 REV A
+A0770,Intake Works,spreadsheet,wexmoor instruments jkn1388e plc fw: 3.12
+A0771,Lift Station 7,spreadsheet,CORVANE SYS BB-6699 FW V17.012
+A0772,Remote Tank 11,netmon,Dunmoor Technologies BNP-3962A PN/DP 5.6
+A0773,Filter Gallery,netmon,Ostenvale Communications SG1396A PLC
+A0774,Treatment Plant B,spreadsheet,Wexmoor Instruments NZ-1892S firmware 9.2 Rev. C
+A0775,Filter Gallery,spreadsheet,Brindlecross Ind. Inc ZF-7863 FW 19.046
+A0776,Booster Station 4,netmon,TARNHOLLOW ELEC PLJ-3864 PN/DP FW V2.1.3
+A0777,Intake Works,netmon,sundermere auto st6187 controller fw 1.3.6
+A0778,Intake Works,netmon,Dunmoor Tech GmbH HG-6018 V4.2
+A0779,Filter Gallery,netmon,marrowgate ctrl fyy 8425 panel fw v3.4
+A0780,Reservoir 2,netmon,TPZ 4123 CVN Systems CPU PN/DP FW V24.006
+A0781,Remote Tank 11,netmon,Quillmark Automation CBN-3752S PLC Module FW 5.1.1
+A0782,Treatment Plant B,spreadsheet,Brindlecross Ind. Inc FT-2999 PN/DP FW V24.001 Rev D
+A0783,Treatment Plant B,spreadsheet,GM511 Sundermere Auto GmbH firmware 3.3.0
+A0784,Treatment Plant B,spreadsheet,Wexmoor Instr. Ltd NZ1892S Controller FW 6.3
+A0785,Treatment Plant A,spreadsheet,OSTENXALE COMM UT 6502 I/O Module 2.0.2
+A0786,Reservoir 2,netmon,veridane controls gmbh je280 pn/dp 15.017
+A0787,Reservoir 2,netmon,ostenvale communications sg-1396a pn/dp
+A0788,Clearwell,netmon,Wexmoor Instruments JKN 1388E FW 2.3
+A0789,Reservoir 2,netmon,NLN 3360 Quillmark Automation Unit Controller 2.2.2
+A0790,Clearwell,spreadsheet,CVN Systems TPZ 4123 25.006
+A0791,Intake Works,netmon,Marrowgate Controls FYY8425 Module Unit FW 3.5
+A0792,Control Room,netmon,kestrelway sys ltd ehr5722 unit fw v8.0
+A0793,Control Room,spreadsheet,Marrowgate Controls WH-3467 CPU
+A0794,Filter Gallery,spreadsheet,CVN Systems TPZ4123 Controller firmware 23.017
+A0795,Remote Tank 11,netmon,wexmoor instr yl849 ethernet fw 3.0 rev. a
+A0796,Treatment Plant A,netmon,pellimar instr tl 3495 plc controller fw v4.1.6
+A0797,Treatment Plant A,netmon,QUILLMARK AUTO CBN3752S I/O PN/DP 5.0.0
+A0798,Filter Gallery,spreadsheet,SG-1306A OTENVALE COMM
+A0799,Reservoir 2,spreadsheet,brindlecross industrial rtr-8464s module 19.012
+A0800,Intake Works,netmon,brindlecross ind. inc zf-7863 i/o v19.035
+A0801,Remote Tank 11,spreadsheet,CORVANE SYS TAF984 HMI V2.9.3
+A0802,Treatment Plant A,netmon,UF-8331 Quillmark Auto Inc PLC HMI
+A0803,Intake Works,netmon,quillmark automation uf-8931 rev. b
+A0804,Clearwell,spreadsheet,DUNMOOR TECH RS 4830 Module PLC FW 4.4
+A0805,Intake Works,spreadsheet,RTR8464S BRINDLECROSS IND 21.043 Rev. B
+A0806,Intake Works,netmon,Pellimar Instruments RZ-6160
+A0807,Intake Works,netmon,MRL-4196A Corvane Systems PN/DP REV D
+A0808,Treatment Plant B,spreadsheet,kestrelway sys ltd az 5246 cpu v6.11
+A0809,Filter Gallery,spreadsheet,DUNMOOR TECH BNP3962A Unit v6.0
+A0810,Filter Gallery,spreadsheet,Veridane Controls BNC 5513 HMI 26.028
+A0811,Filter Gallery,netmon,dunmoor tech bnp 3962a v6.0
+A0812,Booster Station 4,netmon,rs4830 dunmoor technologies i/o i/o 4.7
+A0813,Intake Works,spreadsheet,BNC 5513 VERIDANE CTRL FW 26.007
+A0814,Control Room,spreadsheet,veridane controls je 280 hmi v15.017
+A0815,Raw Water Pump Station,netmon,pellimar instr jn-2513a plc hmi firmware 18.023
+A0816,Treatment Plant B,spreadsheet,qmk automation uf 8331 plc
+A0817,Lift Station 7,spreadsheet,CORVANE SYS BB-6699 Panel Controller FW: 19.003
+A0818,Treatment Plant A,netmon,BB-6699 CORVANE SYS CPU PN/DP V17.002
+A0819,Clearwell,netmon,Kestrelway Sys Ltd EHR5722 Unit Ethernet FW V7.0
+A0820,Treatment Plant A,netmon,Veridane Controls GmbH WP 6961A PN/DP FW V18.056
+A0821,Clearwell,spreadsheet,tarnhollow elec mxn7781 pn/dp i/o v2.3.2
+A0822,Booster Station 4,netmon,KESTRELWAY SYS AZ5246 Ethernet PLC 6.12
+A0823,Booster Station 4,spreadsheet,ST-6187 SUNDERMERE AUTO V1.5.0
+A0824,Treatment Plant A,netmon,Veridane Controls WP-6961A FW V18.041
+A0825,Clearwell,netmon,Brindlecross Ind. Inc FT-2999 PN/DP V23.033
+A0826,Treatment Plant A,netmon,PLLIMAR INSTR JN-2513A 18.026
+A0827,Reservoir 2,netmon,Pellimar RZ 6160 Ethernet Unit
+A0828,Intake Works,spreadsheet,quillmark auto inc qx200 fw v4.0
+A0829,Control Room,netmon,Dunoor Technologies BNP-3162A CPU 5.13
+A0830,Booster Station 4,netmon,OSTENVALE COMM UT 6502 Panel firmware 3.0.1
+A0831,Chlorination Building,netmon,BRINDLECROSS IND ZF7863 firmware 19.046
+A0832,Booster Station 4,netmon,Corvane Systems BB-6699 firmware 20.041
+A0833,Control Room,spreadsheet,VERIDANE CTRL PYG-9475 HMI 3.0.6
+A0834,Intake Works,spreadsheet,PELLIMAR INSTR RZ 6160
+A0835,Lift Station 7,netmon,Veridane Controls GmbH BNC-5518 V26.020
+A0836,Clearwell,spreadsheet,Tarnhollow Elec. Inc PLJ-3664 HMI 2.1.2
+A0837,Clearwell,netmon,Pellimar JN2513A Controller FW 18.023
+A0838,Lift Station 7,netmon,Veridane Controls GmbH WP-6961A v20.009
+A0839,Reservoir 2,spreadsheet,pellimar instruments am-7861 22.019
+A0840,Reservoir 2,spreadsheet,wexmoor instruments jkn-1381e unit i/o fw v3.3
+A0841,Booster Station 4,spreadsheet,Tarnhollow Electric KAM 2828 Module FW: 1.1.2
+A0842,Remote Tank 11,netmon,ostenvale comm ltd zb5521 fw v2.0.1
+A0843,Control Room,spreadsheet,TPZ 4123 CORVANE SYS PN/DP V23.017
+A0844,Reservoir 2,netmon,Pellimar RZ6160
+A0845,Reservoir 2,netmon,Kestrelway Sys Ltd NYH3149 Panel Panel Rev. C
+A0846,Lift Station 7,spreadsheet,PLJ3664 TARNHOLLOW ELEC FW 3.0.2
+A0847,Lift Station 7,netmon,brindlecross industrial ft2999 plc fw: 24.023
+A0848,Clearwell,netmon,Corvane Systems BB 6699 PLC FW 20.004
+A0849,Control Room,spreadsheet,PELLIMAR INSTR JN2513A HMI v17.036
+A0850,Lift Station 7,spreadsheet,Marrowgate Controls AEK792 FW V4.6
+A0851,Lift Station 7,netmon,DUNMOOR TECH RS 4830 I/O 5.3
+A0852,Reservoir 2,spreadsheet,cbn3752s quillmark auto cpu firmware 7.0.0
+A0853,Clearwell,spreadsheet,QMK Automation UF-8331
+A0854,Clearwell,netmon,LUT-477 MARROWGATE CTRL Ethernet FW V3.4 Rev. B
+A0855,Filter Gallery,spreadsheet,brindlecross ind ft-2999 ethernet plc fw v23.015
+A0856,Filter Gallery,spreadsheet,TARNHOLLOW ELEC FCB-2307 CPU FW V4.1.8
+A0857,Raw Water Pump Station,spreadsheet,QUILLMARK AUTO UF 8331 PN/DP Ethernet
+A0858,Control Room,netmon,SUNDERMERE AUTO TT-6208 I/O CPU FW V3.1.0
+A0859,Booster Station 4,spreadsheet,CORVANE SYS BB-6699 HMI FW V16.034
+A0860,Lift Station 7,spreadsheet,Marrowgate Ctrls Inc FYY-8425 PN/DP v6.3
+A0861,Reservoir 2,netmon,MARROXGATE CTRL WH3467 Module Unit
+A0862,Control Room,netmon,CVN Systems MRL-4196A I/O
+A0863,Filter Gallery,spreadsheet,SUNDERMERE AUTO ST6187 v1.4.0 Rev A
+A0864,Treatment Plant B,netmon,sundermere automation st6187 fw v1.3.4
+A0865,Control Room,spreadsheet,Ostenvale Communications ZB5521 v2.2.1
+A0866,Treatment Plant A,spreadsheet,DUNMXOR TECH PG6564 HMI 4.6.8 Rev. B
+A0867,Lift Station 7,spreadsheet,Sundermere Automation ST6187 I/O V2.0.2
+A0868,Treatment Plant A,spreadsheet,KWY Systems AHL 1429 HMI firmware 4.3.6
+A0869,Booster Station 4,netmon,Verixane Controls BNC-5513 CPU FW: 26.025
+A0870,Raw Water Pump Station,netmon,TARNHOLLOW ELEC MXN-7781 Controller FW V2.3.4
+A0871,Control Room,netmon,QUILLMAK AUTO DY3073 PN/DP V3.7.9
+A0872,Reservoir 2,spreadsheet,Brindlecross Industrial ZF7863 19.035
+A0873,Lift Station 7,netmon,Kestrelway Systems NYH-3149 Rev. B
+A0874,Intake Works,spreadsheet,UT6502 OSTENVALE COMM Panel CPU 4.1.1
+A0875,Remote Tank 11,spreadsheet,corvane systems mrl4196a controller
+A0876,Booster Station 4,spreadsheet,BRINDLECROSS IND RTR 8464S FW V21.051 REV D
+A0877,Filter Gallery,netmon,quillmark auto inc cbn3752s module fw: 6.0.0
+A0878,Raw Water Pump Station,netmon,Corvane Systems MRL 4196A PN/DP
+A0879,Treatment Plant B,netmon,Marrowgate Controls WH-3467 Module
+A0880,Filter Gallery,spreadsheet,Sundermere Automation ST-6187 v2.0.2
+A0881,Treatment Plant A,spreadsheet,Pellimar Instruments AM-7861 Controller Controller 21.007
+A0882,Intake Works,spreadsheet,WEXMOOR INSTR JKN-1388E HMI firmware 4.0
+A0883,Clearwell,netmon,Ostenvale Communications ZB 5521 I/O V2.3.0
+A0884,Clearwell,spreadsheet,RZ6160 Pellixar Instruments PLC
+A0885,Treatment Plant B,spreadsheet,veridane ctrl wp-6961a firmware 18.055
+A0886,Raw Water Pump Station,netmon,Brindlecross Ind. Inc ZF 7863 I/O firmware 19.035
+A0887,Reservoir 2,spreadsheet,Quillmark Auto Inc CBN-3752S HMI Controller FW: 5.1.2
+A0888,Chlorination Building,spreadsheet,pellimar am-3861 i/o fw: 20.015
+A0889,Lift Station 7,spreadsheet,CVN Systems MRL4196A
+A0890,Treatment Plant B,spreadsheet,CORVANE SYS MRL 4196A CPU Ethernet
+A0891,Remote Tank 11,netmon,MXN 7781 TARNHOLLOW ELEC FW: 3.0.1
+A0892,Booster Station 4,netmon,TPZ-4123 CORVANE SYS Unit v24.006
+A0893,Control Room,netmon,Marrowgate Controls LUT-477 FW V6.1 REV D
+A0894,Reservoir 2,spreadsheet,ostenvale comm ue-7834 fw 2.0.3
+A0895,Filter Gallery,spreadsheet,Kestrelway Sys Ltd AHL-1429 I/O FW 4.5.6
+A0896,Raw Water Pump Station,netmon,Kestrelway Sys Ltd EHR5722 I/O Unit FW: 8.2
+A0897,Remote Tank 11,netmon,Sundermere Automation ST-6187 v2.0.2
+A0898,Treatment Plant A,spreadsheet,DUNMOOR TECH RS4830 I/O v4.6
+A0899,Raw Water Pump Station,spreadsheet,Kestrelway Sys Ltd NYH3149 Ethernet Panel
+A0900,Reservoir 2,spreadsheet,Quillmark Automation NLN-3360 Ethernet 3.0.0

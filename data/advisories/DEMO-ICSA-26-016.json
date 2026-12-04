@@ -1,0 +1,25 @@
+{
+  "id": "DEMO-ICSA-26-016",
+  "title": "Authentication bypass in controller firmware",
+  "description": "Fictional advisory used to exercise the matcher.",
+  "published": "2026-07-26",
+  "configurations": [
+    {
+      "operator": "OR",
+      "negate": false,
+      "cpeMatch": [
+        {
+          "criteria": "cpe:2.3:o:tarnhollow:plj-3664_firmware:*:*:*:*:*:*:*:*",
+          "vulnerable": true,
+          "versionEndExcluding": "3.0.0"
+        },
+        {
+          "criteria": "cpe:2.3:o:veridane:wp-6961a_firmware:*:*:*:*:*:*:*:*",
+          "vulnerable": true,
+          "versionStartIncluding": "18.044",
+          "versionEndExcluding": "19.024"
+        }
+      ]
+    }
+  ]
+}
